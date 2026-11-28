@@ -3,7 +3,7 @@
 Automated screenshots of domains found in certificate transparency logs via
 [crt.sh](https://crt.sh/).
 
-> Last updated: 27.11.2026
+> Last updated: 28.11.2026
 
 ## Results
 
@@ -153,9 +153,9 @@ Previous runs:
 | `08.04.2026` | [08.04.2026](ddm.org/2026-04-08_08-39-28/README.md) |
 
 
-### [dfbp.co.uk](dfbp.co.uk/2026-11-27_14-40-13/README.md)
+### [dfbp.co.uk](dfbp.co.uk/2026-11-28_13-51-44/README.md)
 
-Latest run: `27.11.2026`
+Latest run: `28.11.2026`
 
 | Metric | Count |
 |-------:|------:|
@@ -167,6 +167,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `28.11.2026` | [28.11.2026](dfbp.co.uk/2026-11-28_13-51-44/README.md) |
 | `27.11.2026` | [27.11.2026](dfbp.co.uk/2026-11-27_14-40-13/README.md) |
 | `26.11.2026` | [26.11.2026](dfbp.co.uk/2026-11-26_14-42-28/README.md) |
 | `25.11.2026` | [25.11.2026](dfbp.co.uk/2026-11-25_15-16-56/README.md) |
@@ -176,12 +177,11 @@ Previous runs:
 | `21.11.2026` | [21.11.2026](dfbp.co.uk/2026-11-21_13-13-40/README.md) |
 | `20.11.2026` | [20.11.2026](dfbp.co.uk/2026-11-20_13-48-38/README.md) |
 | `19.11.2026` | [19.11.2026](dfbp.co.uk/2026-11-19_14-09-23/README.md) |
-| `18.11.2026` | [18.11.2026](dfbp.co.uk/2026-11-18_13-39-19/README.md) |
 
 
-### [dfbr.co.uk](dfbr.co.uk/2026-11-27_14-40-13/README.md)
+### [dfbr.co.uk](dfbr.co.uk/2026-11-28_13-51-44/README.md)
 
-Latest run: `27.11.2026`
+Latest run: `28.11.2026`
 
 | Metric | Count |
 |-------:|------:|
@@ -194,6 +194,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `28.11.2026` | [28.11.2026](dfbr.co.uk/2026-11-28_13-51-44/README.md) |
 | `27.11.2026` | [27.11.2026](dfbr.co.uk/2026-11-27_14-40-13/README.md) |
 | `26.11.2026` | [26.11.2026](dfbr.co.uk/2026-11-26_14-42-28/README.md) |
 | `25.11.2026` | [25.11.2026](dfbr.co.uk/2026-11-25_15-16-56/README.md) |
@@ -203,7 +204,6 @@ Previous runs:
 | `21.11.2026` | [21.11.2026](dfbr.co.uk/2026-11-21_13-13-40/README.md) |
 | `20.11.2026` | [20.11.2026](dfbr.co.uk/2026-11-20_13-48-38/README.md) |
 | `19.11.2026` | [19.11.2026](dfbr.co.uk/2026-11-19_14-09-23/README.md) |
-| `18.11.2026` | [18.11.2026](dfbr.co.uk/2026-11-18_13-39-19/README.md) |
 
 
 ### [dfbr.github.io](dfbr.github.io/2026-04-24_07-05-31/README.md)
@@ -232,9 +232,9 @@ Previous runs:
 | `17.04.2026` | [17.04.2026](dfbr.github.io/2026-04-17_06-57-36/README.md) |
 
 
-### [fitforhospital.co.uk](fitforhospital.co.uk/2026-11-27_14-41-22/README.md)
+### [fitforhospital.co.uk](fitforhospital.co.uk/2026-11-28_13-53-05/README.md)
 
-Latest run: `27.11.2026`
+Latest run: `28.11.2026`
 
 | Metric | Count |
 |-------:|------:|
@@ -246,6 +246,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `28.11.2026` | [28.11.2026](fitforhospital.co.uk/2026-11-28_13-53-05/README.md) |
 | `27.11.2026` | [27.11.2026](fitforhospital.co.uk/2026-11-27_14-41-22/README.md) |
 | `26.11.2026` | [26.11.2026](fitforhospital.co.uk/2026-11-26_14-43-46/README.md) |
 | `25.11.2026` | [25.11.2026](fitforhospital.co.uk/2026-11-25_15-17-05/README.md) |
@@ -255,7 +256,6 @@ Previous runs:
 | `21.11.2026` | [21.11.2026](fitforhospital.co.uk/2026-11-21_13-13-49/README.md) |
 | `20.11.2026` | [20.11.2026](fitforhospital.co.uk/2026-11-20_13-48-44/README.md) |
 | `19.11.2026` | [19.11.2026](fitforhospital.co.uk/2026-11-19_14-09-49/README.md) |
-| `18.11.2026` | [18.11.2026](fitforhospital.co.uk/2026-11-18_13-39-36/README.md) |
 
 
 ### [halfords.co.uk](halfords.co.uk/2026-10-09_11-56-47/README.md)
@@ -747,9 +747,9 @@ Previous runs:
 | `07.04.2026` | [07.04.2026](onlythestoriesyouwant.co.uk/2026-04-07_09-18-43/README.md) |
 
 
-### [onlythestoriesyouwant.link](onlythestoriesyouwant.link/2026-11-27_14-41-37/README.md)
+### [onlythestoriesyouwant.link](onlythestoriesyouwant.link/2026-11-28_13-53-09/README.md)
 
-Latest run: `27.11.2026`
+Latest run: `28.11.2026`
 
 | Metric | Count |
 |-------:|------:|
@@ -761,6 +761,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `28.11.2026` | [28.11.2026](onlythestoriesyouwant.link/2026-11-28_13-53-09/README.md) |
 | `27.11.2026` | [27.11.2026](onlythestoriesyouwant.link/2026-11-27_14-41-37/README.md) |
 | `26.11.2026` | [26.11.2026](onlythestoriesyouwant.link/2026-11-26_14-44-00/README.md) |
 | `25.11.2026` | [25.11.2026](onlythestoriesyouwant.link/2026-11-25_15-17-08/README.md) |
@@ -770,12 +771,11 @@ Previous runs:
 | `21.11.2026` | [21.11.2026](onlythestoriesyouwant.link/2026-11-21_13-13-51/README.md) |
 | `20.11.2026` | [20.11.2026](onlythestoriesyouwant.link/2026-11-20_13-48-46/README.md) |
 | `19.11.2026` | [19.11.2026](onlythestoriesyouwant.link/2026-11-19_14-09-50/README.md) |
-| `18.11.2026` | [18.11.2026](onlythestoriesyouwant.link/2026-11-18_13-39-40/README.md) |
 
 
-### [rowanpage.co.uk](rowanpage.co.uk/2026-11-27_14-41-42/README.md)
+### [rowanpage.co.uk](rowanpage.co.uk/2026-11-28_13-53-14/README.md)
 
-Latest run: `27.11.2026`
+Latest run: `28.11.2026`
 
 | Metric | Count |
 |-------:|------:|
@@ -787,6 +787,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `28.11.2026` | [28.11.2026](rowanpage.co.uk/2026-11-28_13-53-14/README.md) |
 | `27.11.2026` | [27.11.2026](rowanpage.co.uk/2026-11-27_14-41-42/README.md) |
 | `26.11.2026` | [26.11.2026](rowanpage.co.uk/2026-11-26_14-44-11/README.md) |
 | `25.11.2026` | [25.11.2026](rowanpage.co.uk/2026-11-25_15-17-12/README.md) |
@@ -796,17 +797,16 @@ Previous runs:
 | `21.11.2026` | [21.11.2026](rowanpage.co.uk/2026-11-21_13-13-54/README.md) |
 | `20.11.2026` | [20.11.2026](rowanpage.co.uk/2026-11-20_13-48-52/README.md) |
 | `19.11.2026` | [19.11.2026](rowanpage.co.uk/2026-11-19_14-10-20/README.md) |
-| `18.11.2026` | [18.11.2026](rowanpage.co.uk/2026-11-18_13-39-46/README.md) |
 
 
-### [salford.ac.uk](salford.ac.uk/2026-11-27_14-41-51/README.md)
+### [salford.ac.uk](salford.ac.uk/2026-11-28_13-53-21/README.md)
 
-Latest run: `27.11.2026`
+Latest run: `28.11.2026`
 
 | Metric | Count |
 |-------:|------:|
 | Total domains found | 1074 |
-| Successes | 26 |
+| Successes | 27 |
 | ERR_CONNECTION_CLOSED | 2 |
 | ERR_CONNECTION_REFUSED | 1 |
 | ERR_CONNECTION_RESET | 7 |
@@ -814,13 +814,13 @@ Latest run: `27.11.2026`
 | HTTP 403 | 716 |
 | HTTP 404 | 1 |
 | HTTP 502 | 1 |
-| HTTP 503 | 1 |
 | timeout | 189 |
 
 Previous runs:
 
 | Run | Link |
 |-----|------|
+| `28.11.2026` | [28.11.2026](salford.ac.uk/2026-11-28_13-53-21/README.md) |
 | `27.11.2026` | [27.11.2026](salford.ac.uk/2026-11-27_14-41-51/README.md) |
 | `26.11.2026` | [26.11.2026](salford.ac.uk/2026-11-26_14-44-16/README.md) |
 | `25.11.2026` | [25.11.2026](salford.ac.uk/2026-11-25_15-17-19/README.md) |
@@ -830,7 +830,6 @@ Previous runs:
 | `21.11.2026` | [21.11.2026](salford.ac.uk/2026-11-21_13-13-58/README.md) |
 | `20.11.2026` | [20.11.2026](salford.ac.uk/2026-11-20_13-48-54/README.md) |
 | `19.11.2026` | [19.11.2026](salford.ac.uk/2026-11-19_14-10-49/README.md) |
-| `18.11.2026` | [18.11.2026](salford.ac.uk/2026-11-18_13-39-52/README.md) |
 
 
 ### [sars.no](sars.no/2026-04-15_06-54-07/README.md)

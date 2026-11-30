@@ -9,7 +9,7 @@ layout: default
 
 Domains present in results but not listed as active in `domains.yml`.
 
-> Last updated: 29.11.2026
+> Last updated: 30.11.2026
 
 ## Legacy Domains
 

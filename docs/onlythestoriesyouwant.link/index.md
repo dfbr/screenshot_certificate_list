@@ -12,7 +12,7 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.onlythestoriesyouwant.link).
 
-## Latest Run: 01.12.2026
+## Latest Run: 03.12.2026
 
 | Metric | Count |
 |-------:|------:|
@@ -24,6 +24,7 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.onlythestoriesyouwant.link).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `03.12.2026` | 2 | 0 | [View](2026-12-03_04-34-53/) |
 | `01.12.2026` | 2 | 0 | [View](2026-12-01_23-26-58/) |
 | `30.11.2026` | 2 | 0 | [View](2026-11-30_16-33-56/) |
 | `29.11.2026` | 2 | 0 | [View](2026-11-29_13-57-48/) |
@@ -33,4 +34,3 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.onlythestoriesyouwant.link).
 | `25.11.2026` | 2 | 0 | [View](2026-11-25_15-17-08/) |
 | `24.11.2026` | 1 | 0 | [View](2026-11-24_15-38-32/) |
 | `23.11.2026` | 1 | 0 | [View](2026-11-23_15-47-19/) |
-| `22.11.2026` | 1 | 0 | [View](2026-11-22_13-10-02/) |

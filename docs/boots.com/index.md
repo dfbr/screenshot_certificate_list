@@ -17,12 +17,12 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.boots.com).
 | Metric | Count |
 |-------:|------:|
 | Total subdomains found | 772 |
-| Online | 19 |
+| Online | 18 |
 | ERR_CONNECTION_RESET | 1 |
 | ERR_EMPTY_RESPONSE | 1 |
 | ERR_NAME_NOT_RESOLVED | 673 |
 | ERR_SSL_UNRECOGNIZED_NAME_ALERT | 1 |
-| HTTP 403 | 27 |
+| HTTP 403 | 28 |
 | HTTP 404 | 11 |
 | HTTP 409 | 1 |
 | HTTP 410 | 2 |
@@ -34,4 +34,5 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.boots.com).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `03.12.2026` | 772 | 18 | [View](2026-12-03_15-39-51/) |
 | `03.12.2026` | 772 | 19 | [View](2026-12-03_13-22-45/) |

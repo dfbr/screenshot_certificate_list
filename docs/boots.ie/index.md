@@ -1,0 +1,34 @@
+---
+title: "boots.ie"
+layout: default
+legacy: false
+---
+
+# boots.ie
+
+[← All domains](../)
+
+[Open latest screenshots gallery](gallery/)
+
+Subdomains from [crt.sh](https://crt.sh/?q=%.boots.ie).
+
+## Latest Run: 03.12.2026
+
+| Metric | Count |
+|-------:|------:|
+| Total subdomains found | 82 |
+| Online | 6 |
+| ERR_EMPTY_RESPONSE | 1 |
+| ERR_NAME_NOT_RESOLVED | 55 |
+| ERR_SSL_UNRECOGNIZED_NAME_ALERT | 1 |
+| HTTP 403 | 11 |
+| HTTP 404 | 3 |
+| HTTP 500 | 1 |
+| HTTP 503 | 3 |
+| timeout | 1 |
+
+## Run History
+
+| Run | Subdomains | Online | Details |
+|-----|-----------|--------|---------|
+| `03.12.2026` | 82 | 6 | [View](2026-12-03_15-41-59/) |

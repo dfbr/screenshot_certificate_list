@@ -1,0 +1,31 @@
+---
+title: "soapandglory.com"
+layout: default
+legacy: false
+---
+
+# soapandglory.com
+
+[← All domains](../)
+
+[Open latest screenshots gallery](gallery/)
+
+Subdomains from [crt.sh](https://crt.sh/?q=%.soapandglory.com).
+
+## Latest Run: 03.12.2026
+
+| Metric | Count |
+|-------:|------:|
+| Total subdomains found | 11 |
+| Online | 3 |
+| ERR_CONNECTION_REFUSED | 1 |
+| ERR_NAME_NOT_RESOLVED | 2 |
+| HTTP 403 | 2 |
+| HTTP 500 | 1 |
+| timeout | 2 |
+
+## Run History
+
+| Run | Subdomains | Online | Details |
+|-----|-----------|--------|---------|
+| `03.12.2026` | 11 | 3 | [View](2026-12-03_16-05-12/) |

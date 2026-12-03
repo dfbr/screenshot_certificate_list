@@ -1,0 +1,27 @@
+---
+title: "bootsinsurance.com"
+layout: default
+legacy: false
+---
+
+# bootsinsurance.com
+
+[← All domains](../)
+
+[Open latest screenshots gallery](gallery/)
+
+Subdomains from [crt.sh](https://crt.sh/?q=%.bootsinsurance.com).
+
+## Latest Run: 03.12.2026
+
+| Metric | Count |
+|-------:|------:|
+| Total subdomains found | 1 |
+| Online | 0 |
+| HTTP 403 | 1 |
+
+## Run History
+
+| Run | Subdomains | Online | Details |
+|-----|-----------|--------|---------|
+| `03.12.2026` | 1 | 0 | [View](2026-12-03_15-49-33/) |

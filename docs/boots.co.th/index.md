@@ -1,0 +1,29 @@
+---
+title: "boots.co.th"
+layout: default
+legacy: false
+---
+
+# boots.co.th
+
+[← All domains](../)
+
+[Open latest screenshots gallery](gallery/)
+
+Subdomains from [crt.sh](https://crt.sh/?q=%.boots.co.th).
+
+## Latest Run: 03.12.2026
+
+| Metric | Count |
+|-------:|------:|
+| Total subdomains found | 5 |
+| Online | 2 |
+| HTTP 400 | 1 |
+| HTTP 404 | 1 |
+| HTTP 503 | 1 |
+
+## Run History
+
+| Run | Subdomains | Online | Details |
+|-----|-----------|--------|---------|
+| `03.12.2026` | 5 | 2 | [View](2026-12-03_15-38-08/) |

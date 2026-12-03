@@ -1,0 +1,37 @@
+---
+title: "boots.com"
+layout: default
+legacy: false
+---
+
+# boots.com
+
+[← All domains](../)
+
+[Open latest screenshots gallery](gallery/)
+
+Subdomains from [crt.sh](https://crt.sh/?q=%.boots.com).
+
+## Latest Run: 03.12.2026
+
+| Metric | Count |
+|-------:|------:|
+| Total subdomains found | 772 |
+| Online | 19 |
+| ERR_CONNECTION_RESET | 1 |
+| ERR_EMPTY_RESPONSE | 1 |
+| ERR_NAME_NOT_RESOLVED | 673 |
+| ERR_SSL_UNRECOGNIZED_NAME_ALERT | 1 |
+| HTTP 403 | 27 |
+| HTTP 404 | 11 |
+| HTTP 409 | 1 |
+| HTTP 410 | 2 |
+| HTTP 500 | 2 |
+| HTTP 503 | 2 |
+| timeout | 32 |
+
+## Run History
+
+| Run | Subdomains | Online | Details |
+|-----|-----------|--------|---------|
+| `03.12.2026` | 772 | 19 | [View](2026-12-03_13-22-45/) |

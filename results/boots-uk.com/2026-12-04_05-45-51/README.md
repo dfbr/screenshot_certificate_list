@@ -1,0 +1,17 @@
+# boots-uk.com — 2026-12-04_05-45-51
+
+Certificates queried from [crt.sh](https://crt.sh/?q=%.boots-uk.com).
+
+## Summary
+
+| Metric | Count |
+|-------:|------:|
+| Total domains found | 2 |
+| Successes | 2 |
+
+## Details
+
+| Domain | Certificate Expires | Result |
+|--------|---------------------|--------|
+| `www.boots-uk.com` | `2026-10-13` | ![www.boots-uk.com](screenshots/www.boots-uk.com.png) |
+| `boots-uk.com` | `2026-10-13` | ![boots-uk.com](screenshots/boots-uk.com.png) |

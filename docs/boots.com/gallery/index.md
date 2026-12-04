@@ -1,5 +1,5 @@
 ---
-title: "boots.com Gallery (03.12.2026)"
+title: "boots.com Gallery (04.12.2026)"
 layout: gallery
 ---
 
@@ -8,109 +8,109 @@ layout: gallery
     <div id="gallery-grid">
       <figure class="gallery-item">
         <a href="https://ae.boots.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-03_15-39-51/screenshots/ae.boots.com.png" alt="ae.boots.com" loading="lazy" />
+          <img src="../2026-12-04_05-48-05/screenshots/ae.boots.com.png" alt="ae.boots.com" loading="lazy" />
           <figcaption>ae.boots.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://assets.boots.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-03_15-39-51/screenshots/assets.boots.com.png" alt="assets.boots.com" loading="lazy" />
+          <img src="../2026-12-04_05-48-05/screenshots/assets.boots.com.png" alt="assets.boots.com" loading="lazy" />
           <figcaption>assets.boots.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://bn.boots.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-03_15-39-51/screenshots/bn.boots.com.png" alt="bn.boots.com" loading="lazy" />
+          <img src="../2026-12-04_05-48-05/screenshots/bn.boots.com.png" alt="bn.boots.com" loading="lazy" />
           <figcaption>bn.boots.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://game.boots.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-03_15-39-51/screenshots/game.boots.com.png" alt="game.boots.com" loading="lazy" />
+          <img src="../2026-12-04_05-48-05/screenshots/game.boots.com.png" alt="game.boots.com" loading="lazy" />
           <figcaption>game.boots.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://kw.boots.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-03_15-39-51/screenshots/kw.boots.com.png" alt="kw.boots.com" loading="lazy" />
+          <img src="../2026-12-04_05-48-05/screenshots/kw.boots.com.png" alt="kw.boots.com" loading="lazy" />
           <figcaption>kw.boots.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://me.boots.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-03_15-39-51/screenshots/me.boots.com.png" alt="me.boots.com" loading="lazy" />
+          <img src="../2026-12-04_05-48-05/screenshots/me.boots.com.png" alt="me.boots.com" loading="lazy" />
           <figcaption>me.boots.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://mi.images.boots.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-03_15-39-51/screenshots/mi.images.boots.com.png" alt="mi.images.boots.com" loading="lazy" />
+          <img src="../2026-12-04_05-48-05/screenshots/mi.images.boots.com.png" alt="mi.images.boots.com" loading="lazy" />
           <figcaption>mi.images.boots.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://onlinedoctor-clinic.boots.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-03_15-39-51/screenshots/onlinedoctor-clinic.boots.com.png" alt="onlinedoctor-clinic.boots.com" loading="lazy" />
+          <img src="../2026-12-04_05-48-05/screenshots/onlinedoctor-clinic.boots.com.png" alt="onlinedoctor-clinic.boots.com" loading="lazy" />
           <figcaption>onlinedoctor-clinic.boots.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://onlinedoctor.boots.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-03_15-39-51/screenshots/onlinedoctor.boots.com.png" alt="onlinedoctor.boots.com" loading="lazy" />
+          <img src="../2026-12-04_05-48-05/screenshots/onlinedoctor.boots.com.png" alt="onlinedoctor.boots.com" loading="lazy" />
           <figcaption>onlinedoctor.boots.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://partnerportal.boots.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-03_15-39-51/screenshots/partnerportal.boots.com.png" alt="partnerportal.boots.com" loading="lazy" />
+          <img src="../2026-12-04_05-48-05/screenshots/partnerportal.boots.com.png" alt="partnerportal.boots.com" loading="lazy" />
           <figcaption>partnerportal.boots.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://qt.boots.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-03_15-39-51/screenshots/qt.boots.com.png" alt="qt.boots.com" loading="lazy" />
+          <img src="../2026-12-04_05-48-05/screenshots/qt.boots.com.png" alt="qt.boots.com" loading="lazy" />
           <figcaption>qt.boots.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://sa.boots.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-03_15-39-51/screenshots/sa.boots.com.png" alt="sa.boots.com" loading="lazy" />
+          <img src="../2026-12-04_05-48-05/screenshots/sa.boots.com.png" alt="sa.boots.com" loading="lazy" />
           <figcaption>sa.boots.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://travelhealth.boots.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-03_15-39-51/screenshots/travelhealth.boots.com.png" alt="travelhealth.boots.com" loading="lazy" />
+          <img src="../2026-12-04_05-48-05/screenshots/travelhealth.boots.com.png" alt="travelhealth.boots.com" loading="lazy" />
           <figcaption>travelhealth.boots.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://uae.boots.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-03_15-39-51/screenshots/uae.boots.com.png" alt="uae.boots.com" loading="lazy" />
+          <img src="../2026-12-04_05-48-05/screenshots/uae.boots.com.png" alt="uae.boots.com" loading="lazy" />
           <figcaption>uae.boots.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://vitamins.boots.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-03_15-39-51/screenshots/vitamins.boots.com.png" alt="vitamins.boots.com" loading="lazy" />
+          <img src="../2026-12-04_05-48-05/screenshots/vitamins.boots.com.png" alt="vitamins.boots.com" loading="lazy" />
           <figcaption>vitamins.boots.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://wellbeing.boots.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-03_15-39-51/screenshots/wellbeing.boots.com.png" alt="wellbeing.boots.com" loading="lazy" />
+          <img src="../2026-12-04_05-48-05/screenshots/wellbeing.boots.com.png" alt="wellbeing.boots.com" loading="lazy" />
           <figcaption>wellbeing.boots.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://www.me.boots.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-03_15-39-51/screenshots/www.me.boots.com.png" alt="www.me.boots.com" loading="lazy" />
+          <img src="../2026-12-04_05-48-05/screenshots/www.me.boots.com.png" alt="www.me.boots.com" loading="lazy" />
           <figcaption>www.me.boots.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://www.msf.boots.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-03_15-39-51/screenshots/www.msf.boots.com.png" alt="www.msf.boots.com" loading="lazy" />
+          <img src="../2026-12-04_05-48-05/screenshots/www.msf.boots.com.png" alt="www.msf.boots.com" loading="lazy" />
           <figcaption>www.msf.boots.com</figcaption>
         </a>
       </figure>

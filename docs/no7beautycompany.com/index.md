@@ -12,7 +12,7 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.no7beautycompany.com).
 
-## Latest Run: 03.12.2026
+## Latest Run: 04.12.2026
 
 | Metric | Count |
 |-------:|------:|
@@ -23,4 +23,5 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.no7beautycompany.com).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `04.12.2026` | 2 | 2 | [View](2026-12-04_06-13-42/) |
 | `03.12.2026` | 2 | 2 | [View](2026-12-03_15-59-49/) |

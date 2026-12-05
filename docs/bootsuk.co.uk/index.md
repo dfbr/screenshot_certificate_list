@@ -12,7 +12,7 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.bootsuk.co.uk).
 
-## Latest Run: 04.12.2026
+## Latest Run: 05.12.2026
 
 | Metric | Count |
 |-------:|------:|
@@ -24,5 +24,6 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.bootsuk.co.uk).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `05.12.2026` | 1 | 0 | [View](2026-12-05_14-21-54/) |
 | `04.12.2026` | 1 | 0 | [View](2026-12-04_06-04-48/) |
 | `03.12.2026` | 1 | 0 | [View](2026-12-03_15-52-11/) |

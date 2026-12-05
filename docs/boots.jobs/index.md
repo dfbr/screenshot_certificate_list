@@ -12,7 +12,7 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.boots.jobs).
 
-## Latest Run: 04.12.2026
+## Latest Run: 05.12.2026
 
 | Metric | Count |
 |-------:|------:|
@@ -23,5 +23,6 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.boots.jobs).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `05.12.2026` | 2 | 2 | [View](2026-12-05_14-12-02/) |
 | `04.12.2026` | 2 | 2 | [View](2026-12-04_05-55-57/) |
 | `03.12.2026` | 2 | 2 | [View](2026-12-03_15-44-28/) |

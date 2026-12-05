@@ -1,0 +1,12 @@
+{
+  "cms.no7company.com": "HTTP 403",
+  "dev-www.no7company.com": "HTTP 404",
+  "influencerstudio.no7company.com": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://influencerstudio.no7company.com/",
+  "no7company.com": "ok",
+  "stg-www.no7company.com": "HTTP 404",
+  "volunteersusa.no7company.com": "timeout",
+  "www.dev-www.no7company.com": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.dev-www.no7company.com/",
+  "www.no7company.com": "ok",
+  "www.stg-www.no7company.com": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.stg-www.no7company.com/",
+  "www.volunteersusa.no7company.com": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.volunteersusa.no7company.com/"
+}

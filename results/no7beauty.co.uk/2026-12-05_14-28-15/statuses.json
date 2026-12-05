@@ -1,0 +1,9 @@
+{
+  "checkout.no7beauty.co.uk": "ok",
+  "community.no7beauty.co.uk": "ok",
+  "horizon-api.www.no7beauty.co.uk": "ok",
+  "links.n.no7beauty.co.uk": "Page.goto: net::ERR_CONNECTION_RESET at http://links.n.no7beauty.co.uk/",
+  "links.t.no7beauty.co.uk": "Page.goto: net::ERR_CONNECTION_RESET at http://links.t.no7beauty.co.uk/",
+  "no7beauty.co.uk": "ok",
+  "www.no7beauty.co.uk": "ok"
+}

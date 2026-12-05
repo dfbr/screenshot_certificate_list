@@ -1,5 +1,5 @@
 ---
-title: "soapandglory.co.uk Gallery (04.12.2026)"
+title: "soapandglory.co.uk Gallery (05.12.2026)"
 layout: gallery
 ---
 
@@ -8,7 +8,7 @@ layout: gallery
     <div id="gallery-grid">
       <figure class="gallery-item">
         <a href="https://soapandglory.co.uk" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-04_06-19-40/screenshots/soapandglory.co.uk.png" alt="soapandglory.co.uk" loading="lazy" />
+          <img src="../2026-12-05_14-38-30/screenshots/soapandglory.co.uk.png" alt="soapandglory.co.uk" loading="lazy" />
           <figcaption>soapandglory.co.uk</figcaption>
         </a>
       </figure>

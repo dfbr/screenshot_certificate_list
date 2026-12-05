@@ -8,53 +8,53 @@ layout: default
 Automated screenshots of domains discovered via certificate transparency logs
 ([crt.sh](https://crt.sh/)).
 
-> Last updated: 04.12.2026
+> Last updated: 05.12.2026
 
 ## Monitored Domains
 
 | Domain | Latest Run | Subdomains | Online |
 |--------|------------|-----------|--------|
-| [aromatherapyassociates.com](aromatherapyassociates.com/) | `04.12.2026` | 20 | 3 |
-| [boots-opticians.co.uk](boots-opticians.co.uk/) | `04.12.2026` | 1 | 0 |
-| [boots-pharmacy.co.uk](boots-pharmacy.co.uk/) | `04.12.2026` | 1 | 0 |
-| [boots-uk.com](boots-uk.com/) | `04.12.2026` | 2 | 2 |
-| [boots.co.th](boots.co.th/) | `04.12.2026` | 5 | 2 |
-| [boots.co.uk](boots.co.uk/) | `04.12.2026` | 150 | 2 |
-| [boots.com](boots.com/) | `04.12.2026` | 772 | 18 |
-| [boots.ie](boots.ie/) | `04.12.2026` | 82 | 6 |
-| [boots.jobs](boots.jobs/) | `04.12.2026` | 2 | 2 |
-| [bootsadvantagecard.co.uk](bootsadvantagecard.co.uk/) | `04.12.2026` | 1 | 0 |
-| [bootsadvantagecard.com](bootsadvantagecard.com/) | `04.12.2026` | 1 | 0 |
-| [bootsinsurance.com](bootsinsurance.com/) | `04.12.2026` | 1 | 0 |
-| [bootsopticians.co.uk](bootsopticians.co.uk/) | `04.12.2026` | 1 | 0 |
-| [bootspharmacy.co.uk](bootspharmacy.co.uk/) | `04.12.2026` | 1 | 0 |
-| [bootsphotos.com](bootsphotos.com/) | `04.12.2026` | 1 | 0 |
-| [bootsuk.co.uk](bootsuk.co.uk/) | `04.12.2026` | 1 | 0 |
-| [bootswebmd.com](bootswebmd.com/) | `04.12.2026` | 1 | 0 |
-| [dfbp.co.uk](dfbp.co.uk/) | `04.12.2026` | 1 | 0 |
-| [dfbr.co.uk](dfbr.co.uk/) | `04.12.2026` | 16 | 14 |
-| [fitforhospital.co.uk](fitforhospital.co.uk/) | `04.12.2026` | 1 | 0 |
-| [lizearle.co.uk](lizearle.co.uk/) | `04.12.2026` | 1 | 1 |
-| [lizearle.com](lizearle.com/) | `04.12.2026` | 86 | 17 |
-| [no7beauty.co.uk](no7beauty.co.uk/) | `04.12.2026` | 7 | 5 |
-| [no7beauty.com](no7beauty.com/) | `04.12.2026` | 9 | 6 |
-| [no7beautycompany.com](no7beautycompany.com/) | `04.12.2026` | 2 | 2 |
-| [no7company.com](no7company.com/) | `04.12.2026` | 10 | 3 |
-| [onlythestoriesyouwant.link](onlythestoriesyouwant.link/) | `04.12.2026` | 2 | 0 |
-| [rowanpage.co.uk](rowanpage.co.uk/) | `04.12.2026` | 2 | 0 |
-| [salford.ac.uk](salford.ac.uk/) | `04.12.2026` | 1074 | 27 |
-| [sleekmakeup.co.uk](sleekmakeup.co.uk/) | `04.12.2026` | 1 | 1 |
-| [soapandglory.co.uk](soapandglory.co.uk/) | `04.12.2026` | 1 | 1 |
-| [soapandglory.com](soapandglory.com/) | `04.12.2026` | 11 | 3 |
-| [soltan.co.uk](soltan.co.uk/) | `04.12.2026` | 1 | 0 |
-| [thebootsgroup.co.uk](thebootsgroup.co.uk/) | `04.12.2026` | 2 | 2 |
-| [yourgoodskin.co.uk](yourgoodskin.co.uk/) | `04.12.2026` | 1 | 1 |
+| [aromatherapyassociates.com](aromatherapyassociates.com/) | `05.12.2026` | 20 | 3 |
+| [boots-opticians.co.uk](boots-opticians.co.uk/) | `05.12.2026` | 1 | 0 |
+| [boots-pharmacy.co.uk](boots-pharmacy.co.uk/) | `05.12.2026` | 1 | 0 |
+| [boots-uk.com](boots-uk.com/) | `05.12.2026` | 2 | 2 |
+| [boots.co.th](boots.co.th/) | `05.12.2026` | 5 | 2 |
+| [boots.co.uk](boots.co.uk/) | `05.12.2026` | 150 | 2 |
+| [boots.com](boots.com/) | `05.12.2026` | 772 | 18 |
+| [boots.ie](boots.ie/) | `05.12.2026` | 82 | 6 |
+| [boots.jobs](boots.jobs/) | `05.12.2026` | 2 | 2 |
+| [bootsadvantagecard.co.uk](bootsadvantagecard.co.uk/) | `05.12.2026` | 1 | 0 |
+| [bootsadvantagecard.com](bootsadvantagecard.com/) | `05.12.2026` | 1 | 0 |
+| [bootsinsurance.com](bootsinsurance.com/) | `05.12.2026` | 1 | 0 |
+| [bootsopticians.co.uk](bootsopticians.co.uk/) | `05.12.2026` | 1 | 0 |
+| [bootspharmacy.co.uk](bootspharmacy.co.uk/) | `05.12.2026` | 1 | 0 |
+| [bootsphotos.com](bootsphotos.com/) | `05.12.2026` | 1 | 0 |
+| [bootsuk.co.uk](bootsuk.co.uk/) | `05.12.2026` | 1 | 0 |
+| [bootswebmd.com](bootswebmd.com/) | `05.12.2026` | 1 | 0 |
+| [dfbp.co.uk](dfbp.co.uk/) | `05.12.2026` | 1 | 0 |
+| [dfbr.co.uk](dfbr.co.uk/) | `05.12.2026` | 16 | 14 |
+| [fitforhospital.co.uk](fitforhospital.co.uk/) | `05.12.2026` | 1 | 0 |
+| [lizearle.co.uk](lizearle.co.uk/) | `05.12.2026` | 1 | 1 |
+| [lizearle.com](lizearle.com/) | `05.12.2026` | 86 | 17 |
+| [no7beauty.co.uk](no7beauty.co.uk/) | `05.12.2026` | 7 | 5 |
+| [no7beauty.com](no7beauty.com/) | `05.12.2026` | 9 | 6 |
+| [no7beautycompany.com](no7beautycompany.com/) | `05.12.2026` | 2 | 2 |
+| [no7company.com](no7company.com/) | `05.12.2026` | 10 | 2 |
+| [onlythestoriesyouwant.link](onlythestoriesyouwant.link/) | `05.12.2026` | 2 | 0 |
+| [rowanpage.co.uk](rowanpage.co.uk/) | `05.12.2026` | 2 | 0 |
+| [salford.ac.uk](salford.ac.uk/) | `05.12.2026` | 1074 | 26 |
+| [sleekmakeup.co.uk](sleekmakeup.co.uk/) | `05.12.2026` | 1 | 1 |
+| [soapandglory.co.uk](soapandglory.co.uk/) | `05.12.2026` | 1 | 1 |
+| [soapandglory.com](soapandglory.com/) | `05.12.2026` | 11 | 3 |
+| [soltan.co.uk](soltan.co.uk/) | `05.12.2026` | 1 | 0 |
+| [thebootsgroup.co.uk](thebootsgroup.co.uk/) | `05.12.2026` | 2 | 2 |
+| [yourgoodskin.co.uk](yourgoodskin.co.uk/) | `05.12.2026` | 1 | 1 |
 
 ## Domain Details
 
 ### [aromatherapyassociates.com](aromatherapyassociates.com/)
 
-Latest run: [`04.12.2026`](aromatherapyassociates.com/2026-12-04_05-43-02/)
+Latest run: [`05.12.2026`](aromatherapyassociates.com/2026-12-05_13-59-38/)
 
 | Metric | Count |
 |-------:|------:|
@@ -69,13 +69,14 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](aromatherapyassociates.com/2026-12-05_13-59-38/) | 20 | 3 |
 | [`04.12.2026`](aromatherapyassociates.com/2026-12-04_05-43-02/) | 20 | 3 |
 | [`03.12.2026`](aromatherapyassociates.com/2026-12-03_15-35-02/) | 20 | 3 |
 
 
 ### [boots-opticians.co.uk](boots-opticians.co.uk/)
 
-Latest run: [`04.12.2026`](boots-opticians.co.uk/2026-12-04_05-43-02/)
+Latest run: [`05.12.2026`](boots-opticians.co.uk/2026-12-05_13-59-38/)
 
 | Metric | Count |
 |-------:|------:|
@@ -87,13 +88,14 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](boots-opticians.co.uk/2026-12-05_13-59-38/) | 1 | 0 |
 | [`04.12.2026`](boots-opticians.co.uk/2026-12-04_05-43-02/) | 1 | 0 |
 | [`03.12.2026`](boots-opticians.co.uk/2026-12-03_15-35-02/) | 1 | 0 |
 
 
 ### [boots-pharmacy.co.uk](boots-pharmacy.co.uk/)
 
-Latest run: [`04.12.2026`](boots-pharmacy.co.uk/2026-12-04_05-45-40/)
+Latest run: [`05.12.2026`](boots-pharmacy.co.uk/2026-12-05_14-01-51/)
 
 | Metric | Count |
 |-------:|------:|
@@ -105,13 +107,14 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](boots-pharmacy.co.uk/2026-12-05_14-01-51/) | 1 | 0 |
 | [`04.12.2026`](boots-pharmacy.co.uk/2026-12-04_05-45-40/) | 1 | 0 |
 | [`03.12.2026`](boots-pharmacy.co.uk/2026-12-03_15-37-32/) | 1 | 0 |
 
 
 ### [boots-uk.com](boots-uk.com/)
 
-Latest run: [`04.12.2026`](boots-uk.com/2026-12-04_05-45-51/)
+Latest run: [`05.12.2026`](boots-uk.com/2026-12-05_14-02-32/)
 
 | Metric | Count |
 |-------:|------:|
@@ -122,13 +125,14 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](boots-uk.com/2026-12-05_14-02-32/) | 2 | 2 |
 | [`04.12.2026`](boots-uk.com/2026-12-04_05-45-51/) | 2 | 2 |
 | [`03.12.2026`](boots-uk.com/2026-12-03_15-37-53/) | 2 | 2 |
 
 
 ### [boots.co.th](boots.co.th/)
 
-Latest run: [`04.12.2026`](boots.co.th/2026-12-04_05-46-17/)
+Latest run: [`05.12.2026`](boots.co.th/2026-12-05_14-03-07/)
 
 | Metric | Count |
 |-------:|------:|
@@ -142,13 +146,14 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](boots.co.th/2026-12-05_14-03-07/) | 5 | 2 |
 | [`04.12.2026`](boots.co.th/2026-12-04_05-46-17/) | 5 | 2 |
 | [`03.12.2026`](boots.co.th/2026-12-03_15-38-08/) | 5 | 2 |
 
 
 ### [boots.co.uk](boots.co.uk/)
 
-Latest run: [`04.12.2026`](boots.co.uk/2026-12-04_05-46-31/)
+Latest run: [`05.12.2026`](boots.co.uk/2026-12-05_14-03-22/)
 
 | Metric | Count |
 |-------:|------:|
@@ -164,6 +169,7 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](boots.co.uk/2026-12-05_14-03-22/) | 150 | 2 |
 | [`04.12.2026`](boots.co.uk/2026-12-04_05-46-31/) | 150 | 2 |
 | [`03.12.2026`](boots.co.uk/2026-12-03_15-38-25/) | 150 | 2 |
 | [`03.12.2026`](boots.co.uk/2026-12-03_13-22-45/) | 150 | 2 |
@@ -171,13 +177,14 @@ Previous runs:
 
 ### [boots.com](boots.com/)
 
-Latest run: [`04.12.2026`](boots.com/2026-12-04_05-48-05/)
+Latest run: [`05.12.2026`](boots.com/2026-12-05_14-04-10/)
 
 | Metric | Count |
 |-------:|------:|
 | Total subdomains found | 772 |
 | Online | 18 |
-| ERR_CONNECTION_RESET | 2 |
+| ERR_CONNECTION_RESET | 1 |
+| ERR_EMPTY_RESPONSE | 1 |
 | ERR_NAME_NOT_RESOLVED | 673 |
 | ERR_SSL_UNRECOGNIZED_NAME_ALERT | 1 |
 | HTTP 403 | 28 |
@@ -192,6 +199,7 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](boots.com/2026-12-05_14-04-10/) | 772 | 18 |
 | [`04.12.2026`](boots.com/2026-12-04_05-48-05/) | 772 | 18 |
 | [`03.12.2026`](boots.com/2026-12-03_15-39-51/) | 772 | 18 |
 | [`03.12.2026`](boots.com/2026-12-03_13-22-45/) | 772 | 19 |
@@ -199,7 +207,7 @@ Previous runs:
 
 ### [boots.ie](boots.ie/)
 
-Latest run: [`04.12.2026`](boots.ie/2026-12-04_05-52-48/)
+Latest run: [`05.12.2026`](boots.ie/2026-12-05_14-08-40/)
 
 | Metric | Count |
 |-------:|------:|
@@ -218,13 +226,14 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](boots.ie/2026-12-05_14-08-40/) | 82 | 6 |
 | [`04.12.2026`](boots.ie/2026-12-04_05-52-48/) | 82 | 6 |
 | [`03.12.2026`](boots.ie/2026-12-03_15-41-59/) | 82 | 6 |
 
 
 ### [boots.jobs](boots.jobs/)
 
-Latest run: [`04.12.2026`](boots.jobs/2026-12-04_05-55-57/)
+Latest run: [`05.12.2026`](boots.jobs/2026-12-05_14-12-02/)
 
 | Metric | Count |
 |-------:|------:|
@@ -235,13 +244,14 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](boots.jobs/2026-12-05_14-12-02/) | 2 | 2 |
 | [`04.12.2026`](boots.jobs/2026-12-04_05-55-57/) | 2 | 2 |
 | [`03.12.2026`](boots.jobs/2026-12-03_15-44-28/) | 2 | 2 |
 
 
 ### [bootsadvantagecard.co.uk](bootsadvantagecard.co.uk/)
 
-Latest run: [`04.12.2026`](bootsadvantagecard.co.uk/2026-12-04_05-56-01/)
+Latest run: [`05.12.2026`](bootsadvantagecard.co.uk/2026-12-05_14-12-43/)
 
 | Metric | Count |
 |-------:|------:|
@@ -253,13 +263,14 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](bootsadvantagecard.co.uk/2026-12-05_14-12-43/) | 1 | 0 |
 | [`04.12.2026`](bootsadvantagecard.co.uk/2026-12-04_05-56-01/) | 1 | 0 |
 | [`03.12.2026`](bootsadvantagecard.co.uk/2026-12-03_15-44-50/) | 1 | 0 |
 
 
 ### [bootsadvantagecard.com](bootsadvantagecard.com/)
 
-Latest run: [`04.12.2026`](bootsadvantagecard.com/2026-12-04_05-58-05/)
+Latest run: [`05.12.2026`](bootsadvantagecard.com/2026-12-05_14-15-09/)
 
 | Metric | Count |
 |-------:|------:|
@@ -271,13 +282,14 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](bootsadvantagecard.com/2026-12-05_14-15-09/) | 1 | 0 |
 | [`04.12.2026`](bootsadvantagecard.com/2026-12-04_05-58-05/) | 1 | 0 |
 | [`03.12.2026`](bootsadvantagecard.com/2026-12-03_15-47-23/) | 1 | 0 |
 
 
 ### [bootsinsurance.com](bootsinsurance.com/)
 
-Latest run: [`04.12.2026`](bootsinsurance.com/2026-12-04_06-00-21/)
+Latest run: [`05.12.2026`](bootsinsurance.com/2026-12-05_14-17-41/)
 
 | Metric | Count |
 |-------:|------:|
@@ -289,13 +301,14 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](bootsinsurance.com/2026-12-05_14-17-41/) | 1 | 0 |
 | [`04.12.2026`](bootsinsurance.com/2026-12-04_06-00-21/) | 1 | 0 |
 | [`03.12.2026`](bootsinsurance.com/2026-12-03_15-49-33/) | 1 | 0 |
 
 
 ### [bootsopticians.co.uk](bootsopticians.co.uk/)
 
-Latest run: [`04.12.2026`](bootsopticians.co.uk/2026-12-04_06-01-38/)
+Latest run: [`05.12.2026`](bootsopticians.co.uk/2026-12-05_14-19-15/)
 
 | Metric | Count |
 |-------:|------:|
@@ -307,13 +320,14 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](bootsopticians.co.uk/2026-12-05_14-19-15/) | 1 | 0 |
 | [`04.12.2026`](bootsopticians.co.uk/2026-12-04_06-01-38/) | 1 | 0 |
 | [`03.12.2026`](bootsopticians.co.uk/2026-12-03_15-49-46/) | 1 | 0 |
 
 
 ### [bootspharmacy.co.uk](bootspharmacy.co.uk/)
 
-Latest run: [`04.12.2026`](bootspharmacy.co.uk/2026-12-04_06-03-38/)
+Latest run: [`05.12.2026`](bootspharmacy.co.uk/2026-12-05_14-19-49/)
 
 | Metric | Count |
 |-------:|------:|
@@ -325,13 +339,14 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](bootspharmacy.co.uk/2026-12-05_14-19-49/) | 1 | 0 |
 | [`04.12.2026`](bootspharmacy.co.uk/2026-12-04_06-03-38/) | 1 | 0 |
 | [`03.12.2026`](bootspharmacy.co.uk/2026-12-03_15-50-42/) | 1 | 0 |
 
 
 ### [bootsphotos.com](bootsphotos.com/)
 
-Latest run: [`04.12.2026`](bootsphotos.com/2026-12-04_06-04-03/)
+Latest run: [`05.12.2026`](bootsphotos.com/2026-12-05_14-21-34/)
 
 | Metric | Count |
 |-------:|------:|
@@ -343,13 +358,14 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](bootsphotos.com/2026-12-05_14-21-34/) | 1 | 0 |
 | [`04.12.2026`](bootsphotos.com/2026-12-04_06-04-03/) | 1 | 0 |
 | [`03.12.2026`](bootsphotos.com/2026-12-03_15-51-00/) | 1 | 0 |
 
 
 ### [bootsuk.co.uk](bootsuk.co.uk/)
 
-Latest run: [`04.12.2026`](bootsuk.co.uk/2026-12-04_06-04-48/)
+Latest run: [`05.12.2026`](bootsuk.co.uk/2026-12-05_14-21-54/)
 
 | Metric | Count |
 |-------:|------:|
@@ -361,13 +377,14 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](bootsuk.co.uk/2026-12-05_14-21-54/) | 1 | 0 |
 | [`04.12.2026`](bootsuk.co.uk/2026-12-04_06-04-48/) | 1 | 0 |
 | [`03.12.2026`](bootsuk.co.uk/2026-12-03_15-52-11/) | 1 | 0 |
 
 
 ### [bootswebmd.com](bootswebmd.com/)
 
-Latest run: [`04.12.2026`](bootswebmd.com/2026-12-04_06-07-22/)
+Latest run: [`05.12.2026`](bootswebmd.com/2026-12-05_14-24-03/)
 
 | Metric | Count |
 |-------:|------:|
@@ -379,13 +396,14 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](bootswebmd.com/2026-12-05_14-24-03/) | 1 | 0 |
 | [`04.12.2026`](bootswebmd.com/2026-12-04_06-07-22/) | 1 | 0 |
 | [`03.12.2026`](bootswebmd.com/2026-12-03_15-53-11/) | 1 | 0 |
 
 
 ### [dfbp.co.uk](dfbp.co.uk/)
 
-Latest run: [`04.12.2026`](dfbp.co.uk/2026-12-04_06-07-31/)
+Latest run: [`05.12.2026`](dfbp.co.uk/2026-12-05_14-25-28/)
 
 | Metric | Count |
 |-------:|------:|
@@ -397,6 +415,7 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](dfbp.co.uk/2026-12-05_14-25-28/) | 1 | 0 |
 | [`04.12.2026`](dfbp.co.uk/2026-12-04_06-07-31/) | 1 | 0 |
 | [`03.12.2026`](dfbp.co.uk/2026-12-03_15-54-16/) | 1 | 0 |
 | [`03.12.2026`](dfbp.co.uk/2026-12-03_13-26-47/) | 1 | 0 |
@@ -406,12 +425,11 @@ Previous runs:
 | [`29.11.2026`](dfbp.co.uk/2026-11-29_13-57-07/) | 1 | 0 |
 | [`28.11.2026`](dfbp.co.uk/2026-11-28_13-51-44/) | 1 | 0 |
 | [`27.11.2026`](dfbp.co.uk/2026-11-27_14-40-13/) | 1 | 0 |
-| [`26.11.2026`](dfbp.co.uk/2026-11-26_14-42-28/) | 1 | 0 |
 
 
 ### [dfbr.co.uk](dfbr.co.uk/)
 
-Latest run: [`04.12.2026`](dfbr.co.uk/2026-12-04_06-07-51/)
+Latest run: [`05.12.2026`](dfbr.co.uk/2026-12-05_14-25-43/)
 
 | Metric | Count |
 |-------:|------:|
@@ -424,6 +442,7 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](dfbr.co.uk/2026-12-05_14-25-43/) | 16 | 14 |
 | [`04.12.2026`](dfbr.co.uk/2026-12-04_06-07-51/) | 16 | 14 |
 | [`03.12.2026`](dfbr.co.uk/2026-12-03_15-54-21/) | 16 | 14 |
 | [`03.12.2026`](dfbr.co.uk/2026-12-03_13-27-06/) | 15 | 13 |
@@ -433,12 +452,11 @@ Previous runs:
 | [`29.11.2026`](dfbr.co.uk/2026-11-29_13-57-07/) | 16 | 14 |
 | [`28.11.2026`](dfbr.co.uk/2026-11-28_13-51-44/) | 16 | 14 |
 | [`27.11.2026`](dfbr.co.uk/2026-11-27_14-40-13/) | 16 | 14 |
-| [`26.11.2026`](dfbr.co.uk/2026-11-26_14-42-28/) | 15 | 13 |
 
 
 ### [fitforhospital.co.uk](fitforhospital.co.uk/)
 
-Latest run: [`04.12.2026`](fitforhospital.co.uk/2026-12-04_06-08-05/)
+Latest run: [`05.12.2026`](fitforhospital.co.uk/2026-12-05_14-26-35/)
 
 | Metric | Count |
 |-------:|------:|
@@ -450,6 +468,7 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](fitforhospital.co.uk/2026-12-05_14-26-35/) | 1 | 0 |
 | [`04.12.2026`](fitforhospital.co.uk/2026-12-04_06-08-05/) | 1 | 0 |
 | [`03.12.2026`](fitforhospital.co.uk/2026-12-03_15-54-35/) | 1 | 0 |
 | [`03.12.2026`](fitforhospital.co.uk/2026-12-03_13-28-05/) | 1 | 0 |
@@ -459,12 +478,11 @@ Previous runs:
 | [`29.11.2026`](fitforhospital.co.uk/2026-11-29_13-57-48/) | 1 | 0 |
 | [`28.11.2026`](fitforhospital.co.uk/2026-11-28_13-53-05/) | 1 | 0 |
 | [`27.11.2026`](fitforhospital.co.uk/2026-11-27_14-41-22/) | 1 | 0 |
-| [`26.11.2026`](fitforhospital.co.uk/2026-11-26_14-43-46/) | 1 | 0 |
 
 
 ### [lizearle.co.uk](lizearle.co.uk/)
 
-Latest run: [`04.12.2026`](lizearle.co.uk/2026-12-04_06-08-11/)
+Latest run: [`05.12.2026`](lizearle.co.uk/2026-12-05_14-26-38/)
 
 | Metric | Count |
 |-------:|------:|
@@ -475,13 +493,14 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](lizearle.co.uk/2026-12-05_14-26-38/) | 1 | 1 |
 | [`04.12.2026`](lizearle.co.uk/2026-12-04_06-08-11/) | 1 | 1 |
 | [`03.12.2026`](lizearle.co.uk/2026-12-03_15-54-52/) | 1 | 1 |
 
 
 ### [lizearle.com](lizearle.com/)
 
-Latest run: [`04.12.2026`](lizearle.com/2026-12-04_06-08-40/)
+Latest run: [`05.12.2026`](lizearle.com/2026-12-05_14-26-42/)
 
 | Metric | Count |
 |-------:|------:|
@@ -498,50 +517,54 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](lizearle.com/2026-12-05_14-26-42/) | 86 | 17 |
 | [`04.12.2026`](lizearle.com/2026-12-04_06-08-40/) | 86 | 17 |
 | [`03.12.2026`](lizearle.com/2026-12-03_15-54-57/) | 86 | 17 |
 
 
 ### [no7beauty.co.uk](no7beauty.co.uk/)
 
-Latest run: [`04.12.2026`](no7beauty.co.uk/2026-12-04_06-10-25/)
+Latest run: [`05.12.2026`](no7beauty.co.uk/2026-12-05_14-28-15/)
 
 | Metric | Count |
 |-------:|------:|
 | Total subdomains found | 7 |
 | Online | 5 |
-| ERR_EMPTY_RESPONSE | 2 |
+| ERR_CONNECTION_RESET | 2 |
 
 Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](no7beauty.co.uk/2026-12-05_14-28-15/) | 7 | 5 |
 | [`04.12.2026`](no7beauty.co.uk/2026-12-04_06-10-25/) | 7 | 5 |
 | [`03.12.2026`](no7beauty.co.uk/2026-12-03_15-56-40/) | 7 | 5 |
 
 
 ### [no7beauty.com](no7beauty.com/)
 
-Latest run: [`04.12.2026`](no7beauty.com/2026-12-04_06-12-02/)
+Latest run: [`05.12.2026`](no7beauty.com/2026-12-05_14-29-54/)
 
 | Metric | Count |
 |-------:|------:|
 | Total subdomains found | 9 |
 | Online | 6 |
-| ERR_EMPTY_RESPONSE | 2 |
+| ERR_EMPTY_RESPONSE | 1 |
 | ERR_NAME_NOT_RESOLVED | 1 |
+| ERR_SOCKET_NOT_CONNECTED | 1 |
 
 Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](no7beauty.com/2026-12-05_14-29-54/) | 9 | 6 |
 | [`04.12.2026`](no7beauty.com/2026-12-04_06-12-02/) | 9 | 6 |
 | [`03.12.2026`](no7beauty.com/2026-12-03_15-58-09/) | 9 | 6 |
 
 
 ### [no7beautycompany.com](no7beautycompany.com/)
 
-Latest run: [`04.12.2026`](no7beautycompany.com/2026-12-04_06-13-42/)
+Latest run: [`05.12.2026`](no7beautycompany.com/2026-12-05_14-32-35/)
 
 | Metric | Count |
 |-------:|------:|
@@ -552,33 +575,36 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](no7beautycompany.com/2026-12-05_14-32-35/) | 2 | 2 |
 | [`04.12.2026`](no7beautycompany.com/2026-12-04_06-13-42/) | 2 | 2 |
 | [`03.12.2026`](no7beautycompany.com/2026-12-03_15-59-49/) | 2 | 2 |
 
 
 ### [no7company.com](no7company.com/)
 
-Latest run: [`04.12.2026`](no7company.com/2026-12-04_06-15-25/)
+Latest run: [`05.12.2026`](no7company.com/2026-12-05_14-33-02/)
 
 | Metric | Count |
 |-------:|------:|
 | Total subdomains found | 10 |
-| Online | 3 |
+| Online | 2 |
 | ERR_NAME_NOT_RESOLVED | 4 |
 | HTTP 403 | 1 |
 | HTTP 404 | 2 |
+| timeout | 1 |
 
 Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](no7company.com/2026-12-05_14-33-02/) | 10 | 2 |
 | [`04.12.2026`](no7company.com/2026-12-04_06-15-25/) | 10 | 3 |
 | [`03.12.2026`](no7company.com/2026-12-03_15-59-52/) | 10 | 3 |
 
 
 ### [onlythestoriesyouwant.link](onlythestoriesyouwant.link/)
 
-Latest run: [`04.12.2026`](onlythestoriesyouwant.link/2026-12-04_06-15-43/)
+Latest run: [`05.12.2026`](onlythestoriesyouwant.link/2026-12-05_14-33-52/)
 
 | Metric | Count |
 |-------:|------:|
@@ -590,6 +616,7 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](onlythestoriesyouwant.link/2026-12-05_14-33-52/) | 2 | 0 |
 | [`04.12.2026`](onlythestoriesyouwant.link/2026-12-04_06-15-43/) | 2 | 0 |
 | [`03.12.2026`](onlythestoriesyouwant.link/2026-12-03_16-00-00/) | 2 | 0 |
 | [`03.12.2026`](onlythestoriesyouwant.link/2026-12-03_13-28-23/) | 2 | 0 |
@@ -599,12 +626,11 @@ Previous runs:
 | [`29.11.2026`](onlythestoriesyouwant.link/2026-11-29_13-57-48/) | 2 | 0 |
 | [`28.11.2026`](onlythestoriesyouwant.link/2026-11-28_13-53-09/) | 2 | 0 |
 | [`27.11.2026`](onlythestoriesyouwant.link/2026-11-27_14-41-37/) | 2 | 0 |
-| [`26.11.2026`](onlythestoriesyouwant.link/2026-11-26_14-44-00/) | 2 | 0 |
 
 
 ### [rowanpage.co.uk](rowanpage.co.uk/)
 
-Latest run: [`04.12.2026`](rowanpage.co.uk/2026-12-04_06-15-46/)
+Latest run: [`05.12.2026`](rowanpage.co.uk/2026-12-05_14-34-55/)
 
 | Metric | Count |
 |-------:|------:|
@@ -616,6 +642,7 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](rowanpage.co.uk/2026-12-05_14-34-55/) | 2 | 0 |
 | [`04.12.2026`](rowanpage.co.uk/2026-12-04_06-15-46/) | 2 | 0 |
 | [`03.12.2026`](rowanpage.co.uk/2026-12-03_16-00-54/) | 2 | 0 |
 | [`03.12.2026`](rowanpage.co.uk/2026-12-03_13-28-30/) | 2 | 0 |
@@ -625,17 +652,16 @@ Previous runs:
 | [`29.11.2026`](rowanpage.co.uk/2026-11-29_13-58-39/) | 2 | 0 |
 | [`28.11.2026`](rowanpage.co.uk/2026-11-28_13-53-14/) | 2 | 0 |
 | [`27.11.2026`](rowanpage.co.uk/2026-11-27_14-41-42/) | 2 | 0 |
-| [`26.11.2026`](rowanpage.co.uk/2026-11-26_14-44-11/) | 2 | 0 |
 
 
 ### [salford.ac.uk](salford.ac.uk/)
 
-Latest run: [`04.12.2026`](salford.ac.uk/2026-12-04_06-15-49/)
+Latest run: [`05.12.2026`](salford.ac.uk/2026-12-05_14-35-07/)
 
 | Metric | Count |
 |-------:|------:|
 | Total subdomains found | 1074 |
-| Online | 27 |
+| Online | 26 |
 | ERR_CONNECTION_CLOSED | 2 |
 | ERR_CONNECTION_REFUSED | 1 |
 | ERR_CONNECTION_RESET | 7 |
@@ -643,12 +669,13 @@ Latest run: [`04.12.2026`](salford.ac.uk/2026-12-04_06-15-49/)
 | HTTP 403 | 716 |
 | HTTP 404 | 1 |
 | HTTP 502 | 1 |
-| timeout | 189 |
+| timeout | 190 |
 
 Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](salford.ac.uk/2026-12-05_14-35-07/) | 1074 | 26 |
 | [`04.12.2026`](salford.ac.uk/2026-12-04_06-15-49/) | 1074 | 27 |
 | [`03.12.2026`](salford.ac.uk/2026-12-03_16-01-44/) | 1074 | 27 |
 | [`03.12.2026`](salford.ac.uk/2026-12-03_13-28-34/) | 1074 | 27 |
@@ -658,12 +685,11 @@ Previous runs:
 | [`29.11.2026`](salford.ac.uk/2026-11-29_13-58-47/) | 1074 | 27 |
 | [`28.11.2026`](salford.ac.uk/2026-11-28_13-53-21/) | 1074 | 27 |
 | [`27.11.2026`](salford.ac.uk/2026-11-27_14-41-51/) | 1074 | 26 |
-| [`26.11.2026`](salford.ac.uk/2026-11-26_14-44-16/) | 1074 | 27 |
 
 
 ### [sleekmakeup.co.uk](sleekmakeup.co.uk/)
 
-Latest run: [`04.12.2026`](sleekmakeup.co.uk/2026-12-04_06-17-56/)
+Latest run: [`05.12.2026`](sleekmakeup.co.uk/2026-12-05_14-36-38/)
 
 | Metric | Count |
 |-------:|------:|
@@ -674,13 +700,14 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](sleekmakeup.co.uk/2026-12-05_14-36-38/) | 1 | 1 |
 | [`04.12.2026`](sleekmakeup.co.uk/2026-12-04_06-17-56/) | 1 | 1 |
 | [`03.12.2026`](sleekmakeup.co.uk/2026-12-03_16-02-04/) | 1 | 1 |
 
 
 ### [soapandglory.co.uk](soapandglory.co.uk/)
 
-Latest run: [`04.12.2026`](soapandglory.co.uk/2026-12-04_06-19-40/)
+Latest run: [`05.12.2026`](soapandglory.co.uk/2026-12-05_14-38-30/)
 
 | Metric | Count |
 |-------:|------:|
@@ -691,13 +718,14 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](soapandglory.co.uk/2026-12-05_14-38-30/) | 1 | 1 |
 | [`04.12.2026`](soapandglory.co.uk/2026-12-04_06-19-40/) | 1 | 1 |
 | [`03.12.2026`](soapandglory.co.uk/2026-12-03_16-03-24/) | 1 | 1 |
 
 
 ### [soapandglory.com](soapandglory.com/)
 
-Latest run: [`04.12.2026`](soapandglory.com/2026-12-04_06-20-49/)
+Latest run: [`05.12.2026`](soapandglory.com/2026-12-05_14-39-42/)
 
 | Metric | Count |
 |-------:|------:|
@@ -713,13 +741,14 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](soapandglory.com/2026-12-05_14-39-42/) | 11 | 3 |
 | [`04.12.2026`](soapandglory.com/2026-12-04_06-20-49/) | 11 | 3 |
 | [`03.12.2026`](soapandglory.com/2026-12-03_16-05-12/) | 11 | 3 |
 
 
 ### [soltan.co.uk](soltan.co.uk/)
 
-Latest run: [`04.12.2026`](soltan.co.uk/2026-12-04_06-23-00/)
+Latest run: [`05.12.2026`](soltan.co.uk/2026-12-05_14-41-57/)
 
 | Metric | Count |
 |-------:|------:|
@@ -731,13 +760,14 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](soltan.co.uk/2026-12-05_14-41-57/) | 1 | 0 |
 | [`04.12.2026`](soltan.co.uk/2026-12-04_06-23-00/) | 1 | 0 |
 | [`03.12.2026`](soltan.co.uk/2026-12-03_16-07-21/) | 1 | 0 |
 
 
 ### [thebootsgroup.co.uk](thebootsgroup.co.uk/)
 
-Latest run: [`04.12.2026`](thebootsgroup.co.uk/2026-12-04_06-26-58/)
+Latest run: [`05.12.2026`](thebootsgroup.co.uk/2026-12-05_14-44-04/)
 
 | Metric | Count |
 |-------:|------:|
@@ -748,13 +778,14 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](thebootsgroup.co.uk/2026-12-05_14-44-04/) | 2 | 2 |
 | [`04.12.2026`](thebootsgroup.co.uk/2026-12-04_06-26-58/) | 2 | 2 |
 | [`03.12.2026`](thebootsgroup.co.uk/2026-12-03_16-09-35/) | 2 | 2 |
 
 
 ### [yourgoodskin.co.uk](yourgoodskin.co.uk/)
 
-Latest run: [`04.12.2026`](yourgoodskin.co.uk/2026-12-04_06-27-42/)
+Latest run: [`05.12.2026`](yourgoodskin.co.uk/2026-12-05_14-44-39/)
 
 | Metric | Count |
 |-------:|------:|
@@ -765,6 +796,7 @@ Previous runs:
 
 | Run | Subdomains | Online |
 |-----|-----------|--------|
+| [`05.12.2026`](yourgoodskin.co.uk/2026-12-05_14-44-39/) | 1 | 1 |
 | [`04.12.2026`](yourgoodskin.co.uk/2026-12-04_06-27-42/) | 1 | 1 |
 | [`03.12.2026`](yourgoodskin.co.uk/2026-12-03_16-09-58/) | 1 | 1 |
 

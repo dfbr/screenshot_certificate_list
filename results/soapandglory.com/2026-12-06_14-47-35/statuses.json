@@ -1,0 +1,13 @@
+{
+  "autodiscover.soapandglory.com": "Page.goto: net::ERR_CONNECTION_REFUSED at http://autodiscover.soapandglory.com/",
+  "cdn.comms.soapandglory.com": "HTTP 403",
+  "cdn.crm.soapandglory.com": "HTTP 403",
+  "citrix.soapandglory.com": "timeout",
+  "data.comms.soapandglory.com": "ok",
+  "data.crm.soapandglory.com": "ok",
+  "mail.soapandglory.com": "timeout",
+  "soapandglory.com": "HTTP 500",
+  "www.citrix.soapandglory.com": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.citrix.soapandglory.com/",
+  "www.mail.soapandglory.com": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.mail.soapandglory.com/",
+  "www.soapandglory.com": "ok"
+}

@@ -12,13 +12,13 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.boots.ie).
 
-## Latest Run: 05.12.2026
+## Latest Run: 06.12.2026
 
 | Metric | Count |
 |-------:|------:|
 | Total subdomains found | 82 |
 | Online | 6 |
-| ERR_EMPTY_RESPONSE | 1 |
+| ERR_CONNECTION_RESET | 1 |
 | ERR_NAME_NOT_RESOLVED | 55 |
 | ERR_SSL_UNRECOGNIZED_NAME_ALERT | 1 |
 | HTTP 403 | 11 |
@@ -31,6 +31,7 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.boots.ie).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `06.12.2026` | 82 | 6 | [View](2026-12-06_14-19-26/) |
 | `05.12.2026` | 82 | 6 | [View](2026-12-05_14-08-40/) |
 | `04.12.2026` | 82 | 6 | [View](2026-12-04_05-52-48/) |
 | `03.12.2026` | 82 | 6 | [View](2026-12-03_15-41-59/) |

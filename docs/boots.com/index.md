@@ -12,7 +12,7 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.boots.com).
 
-## Latest Run: 05.12.2026
+## Latest Run: 06.12.2026
 
 | Metric | Count |
 |-------:|------:|
@@ -27,13 +27,14 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.boots.com).
 | HTTP 409 | 1 |
 | HTTP 410 | 2 |
 | HTTP 500 | 2 |
-| HTTP 503 | 2 |
-| timeout | 32 |
+| HTTP 503 | 3 |
+| timeout | 31 |
 
 ## Run History
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `06.12.2026` | 772 | 18 | [View](2026-12-06_14-14-42/) |
 | `05.12.2026` | 772 | 18 | [View](2026-12-05_14-04-10/) |
 | `04.12.2026` | 772 | 18 | [View](2026-12-04_05-48-05/) |
 | `03.12.2026` | 772 | 18 | [View](2026-12-03_15-39-51/) |

@@ -12,21 +12,21 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.no7company.com).
 
-## Latest Run: 05.12.2026
+## Latest Run: 06.12.2026
 
 | Metric | Count |
 |-------:|------:|
 | Total subdomains found | 10 |
-| Online | 2 |
+| Online | 3 |
 | ERR_NAME_NOT_RESOLVED | 4 |
 | HTTP 403 | 1 |
 | HTTP 404 | 2 |
-| timeout | 1 |
 
 ## Run History
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `06.12.2026` | 10 | 3 | [View](2026-12-06_14-43-25/) |
 | `05.12.2026` | 10 | 2 | [View](2026-12-05_14-33-02/) |
 | `04.12.2026` | 10 | 3 | [View](2026-12-04_06-15-25/) |
 | `03.12.2026` | 10 | 3 | [View](2026-12-03_15-59-52/) |

@@ -12,28 +12,29 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.boots.com).
 
-## Latest Run: 06.12.2026
+## Latest Run: 07.12.2026
 
 | Metric | Count |
 |-------:|------:|
 | Total subdomains found | 772 |
-| Online | 18 |
+| Online | 20 |
 | ERR_CONNECTION_RESET | 1 |
 | ERR_EMPTY_RESPONSE | 1 |
 | ERR_NAME_NOT_RESOLVED | 673 |
 | ERR_SSL_UNRECOGNIZED_NAME_ALERT | 1 |
-| HTTP 403 | 28 |
+| HTTP 403 | 27 |
 | HTTP 404 | 11 |
 | HTTP 409 | 1 |
 | HTTP 410 | 2 |
 | HTTP 500 | 2 |
-| HTTP 503 | 3 |
+| HTTP 503 | 2 |
 | timeout | 31 |
 
 ## Run History
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `07.12.2026` | 772 | 20 | [View](2026-12-07_16-42-58/) |
 | `06.12.2026` | 772 | 18 | [View](2026-12-06_14-14-42/) |
 | `05.12.2026` | 772 | 18 | [View](2026-12-05_14-04-10/) |
 | `04.12.2026` | 772 | 18 | [View](2026-12-04_05-48-05/) |

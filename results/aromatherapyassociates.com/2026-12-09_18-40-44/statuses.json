@@ -1,0 +1,22 @@
+{
+  "aa-hq-fw01.aromatherapyassociates.com": "timeout",
+  "aa-usa-fw01.aromatherapyassociates.com": "timeout",
+  "aromatherapyassociates.com": "ok",
+  "asia.aromatherapyassociates.com": "ok",
+  "clickom.e.aromatherapyassociates.com": "HTTP 404",
+  "clickom.o.aromatherapyassociates.com": "HTTP 404",
+  "dev.aromatherapyassociates.com": "timeout",
+  "email.aromatherapyassociates.com": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://email.aromatherapyassociates.com/",
+  "fw-aausa01.aromatherapyassociates.com": "timeout",
+  "fw-hq001.aromatherapyassociates.com": "timeout",
+  "old.aromatherapyassociates.com": "timeout",
+  "orders.aromatherapyassociates.com": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://orders.aromatherapyassociates.com/",
+  "remote.aromatherapyassociates.com": "timeout",
+  "rx.aromatherapyassociates.com": "HTTP 421",
+  "usautm.aromatherapyassociates.com": "timeout",
+  "vpn.aromatherapyassociates.com": "timeout",
+  "www.aromatherapyassociates.com": "ok",
+  "www.asia.aromatherapyassociates.com": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.asia.aromatherapyassociates.com/",
+  "www.remote.aromatherapyassociates.com": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.remote.aromatherapyassociates.com/",
+  "www.usautm.aromatherapyassociates.com": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.usautm.aromatherapyassociates.com/"
+}

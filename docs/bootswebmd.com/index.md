@@ -12,7 +12,7 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.bootswebmd.com).
 
-## Latest Run: 08.12.2026
+## Latest Run: 09.12.2026
 
 | Metric | Count |
 |-------:|------:|
@@ -24,6 +24,7 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.bootswebmd.com).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `09.12.2026` | 1 | 0 | [View](2026-12-09_19-05-18/) |
 | `08.12.2026` | 1 | 0 | [View](2026-12-08_16-36-10/) |
 | `07.12.2026` | 1 | 0 | [View](2026-12-07_17-02-14/) |
 | `06.12.2026` | 1 | 0 | [View](2026-12-06_14-35-08/) |

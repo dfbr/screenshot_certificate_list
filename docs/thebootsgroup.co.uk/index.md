@@ -12,7 +12,7 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.thebootsgroup.co.uk).
 
-## Latest Run: 08.12.2026
+## Latest Run: 09.12.2026
 
 | Metric | Count |
 |-------:|------:|
@@ -23,6 +23,7 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.thebootsgroup.co.uk).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `09.12.2026` | 2 | 2 | [View](2026-12-09_19-27-54/) |
 | `08.12.2026` | 2 | 2 | [View](2026-12-08_16-52-09/) |
 | `07.12.2026` | 2 | 2 | [View](2026-12-07_17-23-09/) |
 | `06.12.2026` | 2 | 2 | [View](2026-12-06_14-52-07/) |

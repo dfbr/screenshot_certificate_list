@@ -12,7 +12,7 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.lizearle.co.uk).
 
-## Latest Run: 09.12.2026
+## Latest Run: 10.12.2026
 
 | Metric | Count |
 |-------:|------:|
@@ -23,6 +23,7 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.lizearle.co.uk).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `10.12.2026` | 1 | 1 | [View](2026-12-10_20-59-35/) |
 | `09.12.2026` | 1 | 1 | [View](2026-12-09_19-07-48/) |
 | `08.12.2026` | 1 | 1 | [View](2026-12-08_16-37-37/) |
 | `07.12.2026` | 1 | 1 | [View](2026-12-07_17-04-58/) |

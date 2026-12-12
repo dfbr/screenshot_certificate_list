@@ -1,5 +1,5 @@
 ---
-title: "aromatherapyassociates.com Gallery (11.12.2026)"
+title: "aromatherapyassociates.com Gallery (12.12.2026)"
 layout: gallery
 ---
 
@@ -8,19 +8,19 @@ layout: gallery
     <div id="gallery-grid">
       <figure class="gallery-item">
         <a href="https://aromatherapyassociates.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-11_21-41-58/screenshots/aromatherapyassociates.com.png" alt="aromatherapyassociates.com" loading="lazy" />
+          <img src="../2026-12-12_20-23-10/screenshots/aromatherapyassociates.com.png" alt="aromatherapyassociates.com" loading="lazy" />
           <figcaption>aromatherapyassociates.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://asia.aromatherapyassociates.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-11_21-41-58/screenshots/asia.aromatherapyassociates.com.png" alt="asia.aromatherapyassociates.com" loading="lazy" />
+          <img src="../2026-12-12_20-23-10/screenshots/asia.aromatherapyassociates.com.png" alt="asia.aromatherapyassociates.com" loading="lazy" />
           <figcaption>asia.aromatherapyassociates.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://www.aromatherapyassociates.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-11_21-41-58/screenshots/www.aromatherapyassociates.com.png" alt="www.aromatherapyassociates.com" loading="lazy" />
+          <img src="../2026-12-12_20-23-10/screenshots/www.aromatherapyassociates.com.png" alt="www.aromatherapyassociates.com" loading="lazy" />
           <figcaption>www.aromatherapyassociates.com</figcaption>
         </a>
       </figure>

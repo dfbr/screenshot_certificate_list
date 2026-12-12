@@ -1,0 +1,104 @@
+# boots.ie — 2026-12-12_20-33-16
+
+Certificates queried from [crt.sh](https://crt.sh/?q=%.boots.ie).
+
+## Summary
+
+| Metric | Count |
+|-------:|------:|
+| Total domains found | 82 |
+| Successes | 6 |
+| ERR_EMPTY_RESPONSE | 1 |
+| ERR_NAME_NOT_RESOLVED | 55 |
+| ERR_SSL_UNRECOGNIZED_NAME_ALERT | 1 |
+| HTTP 403 | 14 |
+| HTTP 404 | 3 |
+| HTTP 500 | 1 |
+| timeout | 1 |
+
+## Details
+
+| Domain | Certificate Expires | Result |
+|--------|---------------------|--------|
+| `account.boots.ie` | `2027-03-24` | `HTTP 404` |
+| `www.st-appointments.boots.ie` | `2022-12-17` | `ERR_NAME_NOT_RESOLVED` |
+| `assets.test6.boots.ie` | `2027-03-31` | `HTTP 403` |
+| `tm.boots.ie` | `2027-02-18` | `ERR_EMPTY_RESPONSE` |
+| `www.stores.stock.int.boots.ie` | `2027-05-08` | `ERR_NAME_NOT_RESOLVED` |
+| `www.rtl2stock.int.boots.ie` | `2026-12-13` | `ERR_NAME_NOT_RESOLVED` |
+| `assets.boots.ie` | `2027-03-21` | ![assets.boots.ie](screenshots/assets.boots.ie.png) |
+| `pt-appointments.boots.ie` | `2022-06-15` | `ERR_NAME_NOT_RESOLVED` |
+| `www.boots.ie` | `2027-04-29` | `HTTP 403` |
+| `www.preview.prod.int.boots.ie` | `2022-02-22` | `ERR_NAME_NOT_RESOLVED` |
+| `www.test6.boots.ie` | `2027-03-31` | `HTTP 403` |
+| `www.scan.boots.ie` | `2027-04-14` | `HTTP 403` |
+| `beta.boots.ie` | `2021-02-24` | `ERR_NAME_NOT_RESOLVED` |
+| `boots.ie` | `2027-04-29` | `HTTP 403` |
+| `www.stores.rtl2.int.boots.ie` | `2026-12-13` | `ERR_NAME_NOT_RESOLVED` |
+| `wifi.rtl2.int.boots.ie` | `2026-12-13` | `ERR_NAME_NOT_RESOLVED` |
+| `test1.boots.ie` | `2027-04-11` | `ERR_NAME_NOT_RESOLVED` |
+| `pt2.boots.ie` | `2027-04-11` | `ERR_NAME_NOT_RESOLVED` |
+| `www.uat-appointments.boots.ie` | `2027-04-17` | `ERR_NAME_NOT_RESOLVED` |
+| `st2.boots.ie` | `2020-12-23` | `ERR_NAME_NOT_RESOLVED` |
+| `pharmacy.uat.boots.ie` | `2026-11-27` | ![pharmacy.uat.boots.ie](screenshots/pharmacy.uat.boots.ie.png) |
+| `test4.boots.ie` | `2027-04-11` | `ERR_NAME_NOT_RESOLVED` |
+| `staging.test6.boots.ie` | `2027-03-31` | `HTTP 403` |
+| `api.rtl2.int.boots.ie` | `2026-12-13` | `ERR_NAME_NOT_RESOLVED` |
+| `queue.boots.ie` | `2027-03-17` | `HTTP 404` |
+| `www.sit2.int.boots.ie` | `2018-05-23` | `ERR_NAME_NOT_RESOLVED` |
+| `www.rtl2stag.int.boots.ie` | `2027-04-29` | `HTTP 403` |
+| `www.rtl2stagstock.int.boots.ie` | `2026-12-13` | `ERR_NAME_NOT_RESOLVED` |
+| `www.stock.int.boots.ie` | `2027-05-08` | `ERR_NAME_NOT_RESOLVED` |
+| `www.sit4.int.boots.ie` | `2018-05-23` | `ERR_NAME_NOT_RESOLVED` |
+| `www.sit3.int.boots.ie` | `2018-05-23` | `ERR_NAME_NOT_RESOLVED` |
+| `www.wifi.prodstag.int.boots.ie` | `2027-05-08` | `ERR_NAME_NOT_RESOLVED` |
+| `m.boots.ie` | `2019-08-05` | `ERR_SSL_UNRECOGNIZED_NAME_ALERT` |
+| `www.stores.boots.ie` | `2027-05-08` | `ERR_NAME_NOT_RESOLVED` |
+| `test2.boots.ie` | `2027-04-11` | `ERR_NAME_NOT_RESOLVED` |
+| `myemails.boots.ie` | `2019-01-09` | `timeout` |
+| `www.beta.boots.ie` | `2021-02-24` | `ERR_NAME_NOT_RESOLVED` |
+| `www.wifi.boots.ie` | `2027-05-08` | `ERR_NAME_NOT_RESOLVED` |
+| `profile.boots.ie` | `2027-04-30` | `HTTP 500` |
+| `www.stores.rtl2stock.int.boots.ie` | `2026-12-13` | `ERR_NAME_NOT_RESOLVED` |
+| `int.boots.ie` | `2021-01-29` | `ERR_NAME_NOT_RESOLVED` |
+| `www.uat2.int.boots.ie` | `2018-05-23` | `ERR_NAME_NOT_RESOLVED` |
+| `uat-appointments.boots.ie` | `2027-04-17` | `HTTP 403` |
+| `04.apiruntime.ch.boots.ie` | `2027-04-16` | `ERR_NAME_NOT_RESOLVED` |
+| `www.preprod-appointments.boots.ie` | `2027-04-17` | `ERR_NAME_NOT_RESOLVED` |
+| `scan.boots.ie` | `2027-04-14` | `HTTP 403` |
+| `st-appointments.boots.ie` | `2022-12-17` | `ERR_NAME_NOT_RESOLVED` |
+| `wifi.rtl2stag.int.boots.ie` | `2026-12-13` | `ERR_NAME_NOT_RESOLVED` |
+| `www.stores.rtl2stag.int.boots.ie` | `2026-12-13` | `ERR_NAME_NOT_RESOLVED` |
+| `test5.boots.ie` | `2027-04-11` | `ERR_NAME_NOT_RESOLVED` |
+| `rtl2.int.boots.ie` | `2023-06-24` | `ERR_NAME_NOT_RESOLVED` |
+| `test3.boots.ie` | `2027-04-11` | `ERR_NAME_NOT_RESOLVED` |
+| `www.stores.rtl2stagstock.int.boots.ie` | `2026-12-13` | `ERR_NAME_NOT_RESOLVED` |
+| `www.pt2.int.boots.ie` | `2017-05-12` | `ERR_NAME_NOT_RESOLVED` |
+| `game.boots.ie` | `2027-03-16` | ![game.boots.ie](screenshots/game.boots.ie.png) |
+| `cm-delivery-bootsroi.int.boots.ie` | `2022-02-22` | `ERR_NAME_NOT_RESOLVED` |
+| `preprod-appointments.boots.ie` | `2027-04-17` | `HTTP 403` |
+| `pt.boots.ie` | `2027-04-11` | `ERR_NAME_NOT_RESOLVED` |
+| `appointments.boots.ie` | `2027-04-16` | `HTTP 403` |
+| `www.game.boots.ie` | `2023-06-17` | `ERR_NAME_NOT_RESOLVED` |
+| `assets.rtl.boots.ie` | `2027-03-21` | `HTTP 403` |
+| `www.prodstagstock.int.boots.ie` | `2027-05-08` | `ERR_NAME_NOT_RESOLVED` |
+| `cm-management-bootsroi.int.boots.ie` | `2022-02-22` | `ERR_NAME_NOT_RESOLVED` |
+| `www.prodstag.int.boots.ie` | `2027-05-08` | `HTTP 403` |
+| `nonprodaccount.boots.ie` | `2027-04-10` | `HTTP 404` |
+| `test3.afdpublic.boots.ie` | `2022-05-21` | `ERR_NAME_NOT_RESOLVED` |
+| `st2.int.boots.ie` | `2020-12-23` | `ERR_NAME_NOT_RESOLVED` |
+| `api.prodstag.int.boots.ie` | `2027-05-08` | `ERR_NAME_NOT_RESOLVED` |
+| `www.rtl2.int.boots.ie` | `2027-04-29` | `HTTP 403` |
+| `05.apiruntime.ch.boots.ie` | `2027-04-16` | `ERR_NAME_NOT_RESOLVED` |
+| `api.rtl2stag.int.boots.ie` | `2026-12-13` | `ERR_NAME_NOT_RESOLVED` |
+| `rtl.boots.ie` | `2027-04-11` | `ERR_NAME_NOT_RESOLVED` |
+| `www.pt-appointments.boots.ie` | `2022-06-15` | `ERR_NAME_NOT_RESOLVED` |
+| `pharmacy.boots.ie` | `2027-04-03` | ![pharmacy.boots.ie](screenshots/pharmacy.boots.ie.png) |
+| `dementiaroadshow.boots.ie` | `2027-04-28` | ![dementiaroadshow.boots.ie](screenshots/dementiaroadshow.boots.ie.png) |
+| `test6.boots.ie` | `2027-04-11` | `ERR_NAME_NOT_RESOLVED` |
+| `www.stores.prodstag.int.boots.ie` | `2027-05-08` | `ERR_NAME_NOT_RESOLVED` |
+| `www.appointments.boots.ie` | `2027-04-16` | `ERR_NAME_NOT_RESOLVED` |
+| `08.apiruntime.ch.boots.ie` | `2027-04-16` | `ERR_NAME_NOT_RESOLVED` |
+| `api.int.boots.ie` | `2027-05-08` | `ERR_NAME_NOT_RESOLVED` |
+| `www.stores.prodstagstock.int.boots.ie` | `2027-05-08` | `ERR_NAME_NOT_RESOLVED` |
+| `pharmacy.qa.boots.ie` | `2027-03-21` | ![pharmacy.qa.boots.ie](screenshots/pharmacy.qa.boots.ie.png) |

@@ -12,19 +12,19 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.no7beauty.co.uk).
 
-## Latest Run: 11.12.2026
+## Latest Run: 12.12.2026
 
 | Metric | Count |
 |-------:|------:|
 | Total subdomains found | 7 |
 | Online | 5 |
-| ERR_CONNECTION_RESET | 1 |
-| ERR_EMPTY_RESPONSE | 1 |
+| ERR_EMPTY_RESPONSE | 2 |
 
 ## Run History
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `12.12.2026` | 7 | 5 | [View](2026-12-12_20-51-17/) |
 | `11.12.2026` | 7 | 5 | [View](2026-12-11_22-08-08/) |
 | `10.12.2026` | 7 | 5 | [View](2026-12-10_21-02-23/) |
 | `09.12.2026` | 7 | 5 | [View](2026-12-09_19-15-33/) |

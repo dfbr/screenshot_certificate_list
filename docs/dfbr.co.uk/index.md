@@ -12,12 +12,12 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.dfbr.co.uk).
 
-## Latest Run: 11.12.2026
+## Latest Run: 12.12.2026
 
 | Metric | Count |
 |-------:|------:|
-| Total subdomains found | 16 |
-| Online | 14 |
+| Total subdomains found | 15 |
+| Online | 13 |
 | HTTP 401 | 1 |
 | HTTP 404 | 1 |
 
@@ -25,6 +25,7 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.dfbr.co.uk).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `12.12.2026` | 15 | 13 | [View](2026-12-12_20-47-55/) |
 | `11.12.2026` | 16 | 14 | [View](2026-12-11_22-06-06/) |
 | `10.12.2026` | 16 | 14 | [View](2026-12-10_20-58-22/) |
 | `09.12.2026` | 16 | 14 | [View](2026-12-09_19-07-04/) |
@@ -34,4 +35,3 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.dfbr.co.uk).
 | `05.12.2026` | 16 | 14 | [View](2026-12-05_14-25-43/) |
 | `04.12.2026` | 16 | 14 | [View](2026-12-04_06-07-51/) |
 | `03.12.2026` | 16 | 14 | [View](2026-12-03_15-54-21/) |
-| `03.12.2026` | 15 | 13 | [View](2026-12-03_13-27-06/) |

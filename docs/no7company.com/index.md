@@ -12,7 +12,7 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.no7company.com).
 
-## Latest Run: 11.12.2026
+## Latest Run: 12.12.2026
 
 | Metric | Count |
 |-------:|------:|
@@ -26,6 +26,7 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.no7company.com).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `12.12.2026` | 10 | 3 | [View](2026-12-12_20-55-04/) |
 | `11.12.2026` | 10 | 3 | [View](2026-12-11_22-13-10/) |
 | `10.12.2026` | 10 | 3 | [View](2026-12-10_21-07-33/) |
 | `09.12.2026` | 10 | 3 | [View](2026-12-09_19-17-44/) |

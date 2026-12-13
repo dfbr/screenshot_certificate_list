@@ -1,5 +1,5 @@
 ---
-title: "no7beautycompany.com Gallery (12.12.2026)"
+title: "no7beautycompany.com Gallery (13.12.2026)"
 layout: gallery
 ---
 
@@ -8,13 +8,13 @@ layout: gallery
     <div id="gallery-grid">
       <figure class="gallery-item">
         <a href="https://no7beautycompany.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-12_20-53-36/screenshots/no7beautycompany.com.png" alt="no7beautycompany.com" loading="lazy" />
+          <img src="../2026-12-13_20-11-51/screenshots/no7beautycompany.com.png" alt="no7beautycompany.com" loading="lazy" />
           <figcaption>no7beautycompany.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://www.no7beautycompany.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-12_20-53-36/screenshots/www.no7beautycompany.com.png" alt="www.no7beautycompany.com" loading="lazy" />
+          <img src="../2026-12-13_20-11-51/screenshots/www.no7beautycompany.com.png" alt="www.no7beautycompany.com" loading="lazy" />
           <figcaption>www.no7beautycompany.com</figcaption>
         </a>
       </figure>

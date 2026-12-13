@@ -1,5 +1,5 @@
 ---
-title: "thebootsgroup.co.uk Gallery (12.12.2026)"
+title: "thebootsgroup.co.uk Gallery (13.12.2026)"
 layout: gallery
 ---
 
@@ -8,13 +8,13 @@ layout: gallery
     <div id="gallery-grid">
       <figure class="gallery-item">
         <a href="https://thebootsgroup.co.uk" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-12_21-02-53/screenshots/thebootsgroup.co.uk.png" alt="thebootsgroup.co.uk" loading="lazy" />
+          <img src="../2026-12-13_20-21-44/screenshots/thebootsgroup.co.uk.png" alt="thebootsgroup.co.uk" loading="lazy" />
           <figcaption>thebootsgroup.co.uk</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://www.thebootsgroup.co.uk" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-12_21-02-53/screenshots/www.thebootsgroup.co.uk.png" alt="www.thebootsgroup.co.uk" loading="lazy" />
+          <img src="../2026-12-13_20-21-44/screenshots/www.thebootsgroup.co.uk.png" alt="www.thebootsgroup.co.uk" loading="lazy" />
           <figcaption>www.thebootsgroup.co.uk</figcaption>
         </a>
       </figure>

@@ -1,5 +1,5 @@
 ---
-title: "onlythestoriesyouwant.link Gallery (13.12.2026)"
+title: "onlythestoriesyouwant.link Gallery (14.12.2026)"
 layout: gallery
 ---
 

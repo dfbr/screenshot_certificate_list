@@ -12,7 +12,7 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.bootspharmacy.co.uk).
 
-## Latest Run: 13.12.2026
+## Latest Run: 14.12.2026
 
 | Metric | Count |
 |-------:|------:|
@@ -24,6 +24,7 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.bootspharmacy.co.uk).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `14.12.2026` | 1 | 0 | [View](2026-12-14_22-25-30/) |
 | `13.12.2026` | 1 | 0 | [View](2026-12-13_20-02-12/) |
 | `12.12.2026` | 1 | 0 | [View](2026-12-12_20-44-14/) |
 | `11.12.2026` | 1 | 0 | [View](2026-12-11_22-01-52/) |
@@ -33,4 +34,3 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.bootspharmacy.co.uk).
 | `07.12.2026` | 1 | 0 | [View](2026-12-07_16-59-17/) |
 | `06.12.2026` | 1 | 0 | [View](2026-12-06_14-32-22/) |
 | `05.12.2026` | 1 | 0 | [View](2026-12-05_14-19-49/) |
-| `04.12.2026` | 1 | 0 | [View](2026-12-04_06-03-38/) |

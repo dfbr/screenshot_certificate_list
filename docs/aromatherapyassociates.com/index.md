@@ -12,7 +12,7 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.aromatherapyassociates.com).
 
-## Latest Run: 14.12.2026
+## Latest Run: 16.12.2026
 
 | Metric | Count |
 |-------:|------:|
@@ -27,6 +27,7 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.aromatherapyassociates.com).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `16.12.2026` | 20 | 3 | [View](2026-12-16_00-54-55/) |
 | `14.12.2026` | 20 | 3 | [View](2026-12-14_21-57-45/) |
 | `13.12.2026` | 20 | 3 | [View](2026-12-13_19-42-40/) |
 | `12.12.2026` | 20 | 3 | [View](2026-12-12_20-23-10/) |
@@ -36,4 +37,3 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.aromatherapyassociates.com).
 | `08.12.2026` | 20 | 3 | [View](2026-12-08_16-12-13/) |
 | `07.12.2026` | 20 | 3 | [View](2026-12-07_16-38-14/) |
 | `06.12.2026` | 20 | 3 | [View](2026-12-06_14-09-48/) |
-| `05.12.2026` | 20 | 3 | [View](2026-12-05_13-59-38/) |

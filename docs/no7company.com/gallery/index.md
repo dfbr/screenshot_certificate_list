@@ -1,5 +1,5 @@
 ---
-title: "no7company.com Gallery (14.12.2026)"
+title: "no7company.com Gallery (16.12.2026)"
 layout: gallery
 ---
 
@@ -8,19 +8,19 @@ layout: gallery
     <div id="gallery-grid">
       <figure class="gallery-item">
         <a href="https://no7company.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-14_22-37-00/screenshots/no7company.com.png" alt="no7company.com" loading="lazy" />
+          <img src="../2026-12-16_01-27-00/screenshots/no7company.com.png" alt="no7company.com" loading="lazy" />
           <figcaption>no7company.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://volunteersusa.no7company.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-14_22-37-00/screenshots/volunteersusa.no7company.com.png" alt="volunteersusa.no7company.com" loading="lazy" />
+          <img src="../2026-12-16_01-27-00/screenshots/volunteersusa.no7company.com.png" alt="volunteersusa.no7company.com" loading="lazy" />
           <figcaption>volunteersusa.no7company.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://www.no7company.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-14_22-37-00/screenshots/www.no7company.com.png" alt="www.no7company.com" loading="lazy" />
+          <img src="../2026-12-16_01-27-00/screenshots/www.no7company.com.png" alt="www.no7company.com" loading="lazy" />
           <figcaption>www.no7company.com</figcaption>
         </a>
       </figure>

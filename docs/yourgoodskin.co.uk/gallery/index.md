@@ -1,5 +1,5 @@
 ---
-title: "yourgoodskin.co.uk Gallery (14.12.2026)"
+title: "yourgoodskin.co.uk Gallery (16.12.2026)"
 layout: gallery
 ---
 
@@ -8,7 +8,7 @@ layout: gallery
     <div id="gallery-grid">
       <figure class="gallery-item">
         <a href="https://yourgoodskin.co.uk" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-14_22-50-27/screenshots/yourgoodskin.co.uk.png" alt="yourgoodskin.co.uk" loading="lazy" />
+          <img src="../2026-12-16_01-38-49/screenshots/yourgoodskin.co.uk.png" alt="yourgoodskin.co.uk" loading="lazy" />
           <figcaption>yourgoodskin.co.uk</figcaption>
         </a>
       </figure>

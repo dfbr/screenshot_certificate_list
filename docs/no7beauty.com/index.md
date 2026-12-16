@@ -18,14 +18,14 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.no7beauty.com).
 |-------:|------:|
 | Total subdomains found | 9 |
 | Online | 6 |
-| ERR_CONNECTION_RESET | 1 |
-| ERR_EMPTY_RESPONSE | 1 |
+| ERR_EMPTY_RESPONSE | 2 |
 | ERR_NAME_NOT_RESOLVED | 1 |
 
 ## Run History
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `16.12.2026` | 9 | 6 | [View](2026-12-16_16-20-19/) |
 | `16.12.2026` | 9 | 6 | [View](2026-12-16_01-24-06/) |
 | `14.12.2026` | 9 | 6 | [View](2026-12-14_22-33-35/) |
 | `13.12.2026` | 9 | 6 | [View](2026-12-13_20-10-36/) |
@@ -35,4 +35,3 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.no7beauty.com).
 | `09.12.2026` | 9 | 6 | [View](2026-12-09_19-16-32/) |
 | `08.12.2026` | 9 | 6 | [View](2026-12-08_16-41-26/) |
 | `07.12.2026` | 9 | 6 | [View](2026-12-07_17-08-03/) |
-| `06.12.2026` | 9 | 6 | [View](2026-12-06_14-40-25/) |

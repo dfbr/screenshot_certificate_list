@@ -8,7 +8,7 @@ layout: gallery
     <div id="gallery-grid">
       <figure class="gallery-item">
         <a href="https://yourgoodskin.co.uk" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-16_01-38-49/screenshots/yourgoodskin.co.uk.png" alt="yourgoodskin.co.uk" loading="lazy" />
+          <img src="../2026-12-16_16-34-39/screenshots/yourgoodskin.co.uk.png" alt="yourgoodskin.co.uk" loading="lazy" />
           <figcaption>yourgoodskin.co.uk</figcaption>
         </a>
       </figure>

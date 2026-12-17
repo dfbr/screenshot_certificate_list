@@ -12,12 +12,12 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.salford.ac.uk).
 
-## Latest Run: 16.12.2026
+## Latest Run: 17.12.2026
 
 | Metric | Count |
 |-------:|------:|
 | Total subdomains found | 1074 |
-| Online | 22 |
+| Online | 27 |
 | ERR_CONNECTION_CLOSED | 2 |
 | ERR_CONNECTION_REFUSED | 1 |
 | ERR_CONNECTION_RESET | 7 |
@@ -25,12 +25,13 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.salford.ac.uk).
 | HTTP 403 | 716 |
 | HTTP 404 | 1 |
 | HTTP 502 | 1 |
-| timeout | 194 |
+| timeout | 189 |
 
 ## Run History
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `17.12.2026` | 1074 | 27 | [View](2026-12-17_12-04-16/) |
 | `16.12.2026` | 1074 | 22 | [View](2026-12-16_16-23-28/) |
 | `16.12.2026` | 1074 | 27 | [View](2026-12-16_01-29-15/) |
 | `14.12.2026` | 1074 | 27 | [View](2026-12-14_22-38-10/) |
@@ -40,4 +41,3 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.salford.ac.uk).
 | `10.12.2026` | 1074 | 27 | [View](2026-12-10_21-09-04/) |
 | `09.12.2026` | 1074 | 27 | [View](2026-12-09_19-18-38/) |
 | `08.12.2026` | 1074 | 27 | [View](2026-12-08_16-44-55/) |
-| `07.12.2026` | 1074 | 26 | [View](2026-12-07_17-14-05/) |

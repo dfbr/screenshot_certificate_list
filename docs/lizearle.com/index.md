@@ -12,24 +12,24 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.lizearle.com).
 
-## Latest Run: 16.12.2026
+## Latest Run: 17.12.2026
 
 | Metric | Count |
 |-------:|------:|
 | Total subdomains found | 86 |
 | Online | 9 |
-| ERR_ADDRESS_UNREACHABLE | 6 |
 | ERR_CONNECTION_REFUSED | 1 |
 | ERR_NAME_NOT_RESOLVED | 28 |
 | ERR_SSL_UNRECOGNIZED_NAME_ALERT | 10 |
 | HTTP 403 | 11 |
 | HTTP 404 | 2 |
-| timeout | 19 |
+| timeout | 25 |
 
 ## Run History
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `17.12.2026` | 86 | 9 | [View](2026-12-17_11-57-07/) |
 | `16.12.2026` | 86 | 9 | [View](2026-12-16_16-17-11/) |
 | `16.12.2026` | 86 | 9 | [View](2026-12-16_01-21-19/) |
 | `14.12.2026` | 86 | 9 | [View](2026-12-14_22-31-07/) |
@@ -39,4 +39,3 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.lizearle.com).
 | `10.12.2026` | 86 | 17 | [View](2026-12-10_21-00-34/) |
 | `09.12.2026` | 86 | 17 | [View](2026-12-09_19-09-45/) |
 | `08.12.2026` | 86 | 17 | [View](2026-12-08_16-37-51/) |
-| `07.12.2026` | 86 | 17 | [View](2026-12-07_17-05-32/) |

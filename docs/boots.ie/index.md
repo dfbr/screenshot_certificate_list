@@ -12,13 +12,13 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.boots.ie).
 
-## Latest Run: 16.12.2026
+## Latest Run: 17.12.2026
 
 | Metric | Count |
 |-------:|------:|
 | Total subdomains found | 82 |
 | Online | 6 |
-| ERR_EMPTY_RESPONSE | 1 |
+| ERR_CONNECTION_RESET | 1 |
 | ERR_NAME_NOT_RESOLVED | 55 |
 | ERR_SSL_UNRECOGNIZED_NAME_ALERT | 1 |
 | HTTP 403 | 14 |
@@ -30,6 +30,7 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.boots.ie).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `17.12.2026` | 82 | 6 | [View](2026-12-17_11-37-02/) |
 | `16.12.2026` | 82 | 6 | [View](2026-12-16_15-57-09/) |
 | `16.12.2026` | 82 | 6 | [View](2026-12-16_01-05-37/) |
 | `14.12.2026` | 82 | 6 | [View](2026-12-14_22-14-43/) |
@@ -39,4 +40,3 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.boots.ie).
 | `10.12.2026` | 82 | 6 | [View](2026-12-10_20-44-20/) |
 | `09.12.2026` | 82 | 6 | [View](2026-12-09_18-48-26/) |
 | `08.12.2026` | 82 | 6 | [View](2026-12-08_16-23-02/) |
-| `07.12.2026` | 82 | 6 | [View](2026-12-07_16-49-03/) |

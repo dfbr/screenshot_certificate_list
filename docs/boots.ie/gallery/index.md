@@ -1,5 +1,5 @@
 ---
-title: "boots.ie Gallery (21.12.2026)"
+title: "boots.ie Gallery (22.12.2026)"
 layout: gallery
 ---
 
@@ -8,37 +8,37 @@ layout: gallery
     <div id="gallery-grid">
       <figure class="gallery-item">
         <a href="https://assets.boots.ie" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-21_12-44-47/screenshots/assets.boots.ie.png" alt="assets.boots.ie" loading="lazy" />
+          <img src="../2026-12-22_12-33-11/screenshots/assets.boots.ie.png" alt="assets.boots.ie" loading="lazy" />
           <figcaption>assets.boots.ie</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://dementiaroadshow.boots.ie" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-21_12-44-47/screenshots/dementiaroadshow.boots.ie.png" alt="dementiaroadshow.boots.ie" loading="lazy" />
+          <img src="../2026-12-22_12-33-11/screenshots/dementiaroadshow.boots.ie.png" alt="dementiaroadshow.boots.ie" loading="lazy" />
           <figcaption>dementiaroadshow.boots.ie</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://game.boots.ie" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-21_12-44-47/screenshots/game.boots.ie.png" alt="game.boots.ie" loading="lazy" />
+          <img src="../2026-12-22_12-33-11/screenshots/game.boots.ie.png" alt="game.boots.ie" loading="lazy" />
           <figcaption>game.boots.ie</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://pharmacy.boots.ie" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-21_12-44-47/screenshots/pharmacy.boots.ie.png" alt="pharmacy.boots.ie" loading="lazy" />
+          <img src="../2026-12-22_12-33-11/screenshots/pharmacy.boots.ie.png" alt="pharmacy.boots.ie" loading="lazy" />
           <figcaption>pharmacy.boots.ie</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://pharmacy.qa.boots.ie" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-21_12-44-47/screenshots/pharmacy.qa.boots.ie.png" alt="pharmacy.qa.boots.ie" loading="lazy" />
+          <img src="../2026-12-22_12-33-11/screenshots/pharmacy.qa.boots.ie.png" alt="pharmacy.qa.boots.ie" loading="lazy" />
           <figcaption>pharmacy.qa.boots.ie</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://pharmacy.uat.boots.ie" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-21_12-44-47/screenshots/pharmacy.uat.boots.ie.png" alt="pharmacy.uat.boots.ie" loading="lazy" />
+          <img src="../2026-12-22_12-33-11/screenshots/pharmacy.uat.boots.ie.png" alt="pharmacy.uat.boots.ie" loading="lazy" />
           <figcaption>pharmacy.uat.boots.ie</figcaption>
         </a>
       </figure>

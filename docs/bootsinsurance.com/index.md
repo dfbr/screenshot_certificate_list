@@ -12,7 +12,7 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.bootsinsurance.com).
 
-## Latest Run: 21.12.2026
+## Latest Run: 22.12.2026
 
 | Metric | Count |
 |-------:|------:|
@@ -24,6 +24,7 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.bootsinsurance.com).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `22.12.2026` | 1 | 0 | [View](2026-12-22_12-41-22/) |
 | `21.12.2026` | 1 | 0 | [View](2026-12-21_12-52-18/) |
 | `20.12.2026` | 1 | 0 | [View](2026-12-20_10-53-09/) |
 | `19.12.2026` | 1 | 0 | [View](2026-12-19_10-47-41/) |
@@ -33,4 +34,3 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.bootsinsurance.com).
 | `16.12.2026` | 1 | 0 | [View](2026-12-16_01-14-11/) |
 | `14.12.2026` | 1 | 0 | [View](2026-12-14_22-24-00/) |
 | `13.12.2026` | 1 | 0 | [View](2026-12-13_20-00-07/) |
-| `12.12.2026` | 1 | 0 | [View](2026-12-12_20-41-18/) |

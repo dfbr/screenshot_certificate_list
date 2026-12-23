@@ -1,5 +1,5 @@
 ---
-title: "bootswebmd.com Gallery (22.12.2026)"
+title: "bootswebmd.com Gallery (23.12.2026)"
 layout: gallery
 ---
 

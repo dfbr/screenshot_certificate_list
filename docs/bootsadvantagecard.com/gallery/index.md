@@ -1,5 +1,5 @@
 ---
-title: "bootsadvantagecard.com Gallery (23.12.2026)"
+title: "bootsadvantagecard.com Gallery (24.12.2026)"
 layout: gallery
 ---
 

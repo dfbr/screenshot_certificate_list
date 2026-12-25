@@ -1,5 +1,5 @@
 ---
-title: "boots.jobs Gallery (24.12.2026)"
+title: "boots.jobs Gallery (25.12.2026)"
 layout: gallery
 ---
 
@@ -8,13 +8,13 @@ layout: gallery
     <div id="gallery-grid">
       <figure class="gallery-item">
         <a href="https://boots.jobs" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-24_12-27-42/screenshots/boots.jobs.png" alt="boots.jobs" loading="lazy" />
+          <img src="../2026-12-25_12-15-00/screenshots/boots.jobs.png" alt="boots.jobs" loading="lazy" />
           <figcaption>boots.jobs</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://www.boots.jobs" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-24_12-27-42/screenshots/www.boots.jobs.png" alt="www.boots.jobs" loading="lazy" />
+          <img src="../2026-12-25_12-15-00/screenshots/www.boots.jobs.png" alt="www.boots.jobs" loading="lazy" />
           <figcaption>www.boots.jobs</figcaption>
         </a>
       </figure>

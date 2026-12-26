@@ -12,7 +12,7 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.yourgoodskin.co.uk).
 
-## Latest Run: 25.12.2026
+## Latest Run: 26.12.2026
 
 | Metric | Count |
 |-------:|------:|
@@ -23,6 +23,7 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.yourgoodskin.co.uk).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `26.12.2026` | 1 | 1 | [View](2026-12-26_12-15-08/) |
 | `25.12.2026` | 1 | 1 | [View](2026-12-25_12-49-50/) |
 | `24.12.2026` | 1 | 1 | [View](2026-12-24_13-18-10/) |
 | `23.12.2026` | 1 | 1 | [View](2026-12-23_12-50-47/) |
@@ -32,4 +33,3 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.yourgoodskin.co.uk).
 | `19.12.2026` | 1 | 1 | [View](2026-12-19_11-13-10/) |
 | `18.12.2026` | 1 | 1 | [View](2026-12-18_11-49-48/) |
 | `17.12.2026` | 1 | 1 | [View](2026-12-17_12-12-43/) |
-| `16.12.2026` | 1 | 1 | [View](2026-12-16_16-34-39/) |

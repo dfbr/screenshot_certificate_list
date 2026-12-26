@@ -1,5 +1,5 @@
 ---
-title: "soltan.co.uk Gallery (25.12.2026)"
+title: "soltan.co.uk Gallery (26.12.2026)"
 layout: gallery
 ---
 

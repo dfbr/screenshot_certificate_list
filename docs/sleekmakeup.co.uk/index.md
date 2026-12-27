@@ -12,7 +12,7 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.sleekmakeup.co.uk).
 
-## Latest Run: 26.12.2026
+## Latest Run: 27.12.2026
 
 | Metric | Count |
 |-------:|------:|
@@ -23,6 +23,7 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.sleekmakeup.co.uk).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `27.12.2026` | 1 | 1 | [View](2026-12-27_12-28-14/) |
 | `26.12.2026` | 1 | 1 | [View](2026-12-26_12-04-24/) |
 | `25.12.2026` | 1 | 1 | [View](2026-12-25_12-39-52/) |
 | `24.12.2026` | 1 | 1 | [View](2026-12-24_13-01-04/) |
@@ -32,4 +33,3 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.sleekmakeup.co.uk).
 | `20.12.2026` | 1 | 1 | [View](2026-12-20_11-06-18/) |
 | `19.12.2026` | 1 | 1 | [View](2026-12-19_11-04-04/) |
 | `18.12.2026` | 1 | 1 | [View](2026-12-18_11-33-43/) |
-| `17.12.2026` | 1 | 1 | [View](2026-12-17_12-04-17/) |

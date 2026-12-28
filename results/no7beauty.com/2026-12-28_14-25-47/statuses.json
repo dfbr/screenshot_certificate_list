@@ -1,0 +1,11 @@
+{
+  "checkout.us.no7beauty.com": "ok",
+  "community.no7beauty.com": "ok",
+  "horizon-api.us.no7beauty.com": "ok",
+  "links.n.us.no7beauty.com": "Page.goto: net::ERR_EMPTY_RESPONSE at http://links.n.us.no7beauty.com/",
+  "links.t.us.no7beauty.com": "Page.goto: net::ERR_EMPTY_RESPONSE at http://links.t.us.no7beauty.com/",
+  "no7beauty.com": "ok",
+  "shop.no7beauty.com": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://shop.no7beauty.com/",
+  "us.no7beauty.com": "ok",
+  "www.no7beauty.com": "ok"
+}

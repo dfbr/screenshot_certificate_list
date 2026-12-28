@@ -12,7 +12,7 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.soapandglory.com).
 
-## Latest Run: 27.12.2026
+## Latest Run: 28.12.2026
 
 | Metric | Count |
 |-------:|------:|
@@ -28,6 +28,7 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.soapandglory.com).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `28.12.2026` | 11 | 3 | [View](2026-12-28_14-33-48/) |
 | `27.12.2026` | 11 | 3 | [View](2026-12-27_12-30-35/) |
 | `26.12.2026` | 11 | 3 | [View](2026-12-26_12-07-28/) |
 | `25.12.2026` | 11 | 3 | [View](2026-12-25_12-43-24/) |
@@ -37,4 +38,3 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.soapandglory.com).
 | `21.12.2026` | 11 | 3 | [View](2026-12-21_13-12-18/) |
 | `20.12.2026` | 11 | 3 | [View](2026-12-20_11-08-32/) |
 | `19.12.2026` | 11 | 3 | [View](2026-12-19_11-07-02/) |
-| `18.12.2026` | 11 | 3 | [View](2026-12-18_11-37-50/) |

@@ -12,7 +12,7 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.boots-opticians.co.uk).
 
-## Latest Run: 27.12.2026
+## Latest Run: 28.12.2026
 
 | Metric | Count |
 |-------:|------:|
@@ -24,6 +24,7 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.boots-opticians.co.uk).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `28.12.2026` | 1 | 0 | [View](2026-12-28_13-53-53/) |
 | `27.12.2026` | 1 | 0 | [View](2026-12-27_11-48-57/) |
 | `26.12.2026` | 1 | 0 | [View](2026-12-26_11-26-14/) |
 | `25.12.2026` | 1 | 0 | [View](2026-12-25_11-56-35/) |
@@ -33,4 +34,3 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.boots-opticians.co.uk).
 | `21.12.2026` | 1 | 0 | [View](2026-12-21_12-34-23/) |
 | `20.12.2026` | 1 | 0 | [View](2026-12-20_10-34-29/) |
 | `19.12.2026` | 1 | 0 | [View](2026-12-19_10-27-41/) |
-| `18.12.2026` | 1 | 0 | [View](2026-12-18_10-56-21/) |

@@ -12,7 +12,7 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.bootsadvantagecard.co.uk).
 
-## Latest Run: 27.12.2026
+## Latest Run: 28.12.2026
 
 | Metric | Count |
 |-------:|------:|
@@ -24,6 +24,7 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.bootsadvantagecard.co.uk).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `28.12.2026` | 1 | 0 | [View](2026-12-28_14-10-14/) |
 | `27.12.2026` | 1 | 0 | [View](2026-12-27_12-03-34/) |
 | `26.12.2026` | 1 | 0 | [View](2026-12-26_11-42-05/) |
 | `25.12.2026` | 1 | 0 | [View](2026-12-25_12-16-06/) |
@@ -33,4 +34,3 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.bootsadvantagecard.co.uk).
 | `21.12.2026` | 1 | 0 | [View](2026-12-21_12-47-32/) |
 | `20.12.2026` | 1 | 0 | [View](2026-12-20_10-48-08/) |
 | `19.12.2026` | 1 | 0 | [View](2026-12-19_10-43-26/) |
-| `18.12.2026` | 1 | 0 | [View](2026-12-18_11-08-06/) |

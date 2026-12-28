@@ -1,5 +1,5 @@
 ---
-title: "no7beauty.co.uk Gallery (27.12.2026)"
+title: "no7beauty.co.uk Gallery (28.12.2026)"
 layout: gallery
 ---
 
@@ -8,31 +8,31 @@ layout: gallery
     <div id="gallery-grid">
       <figure class="gallery-item">
         <a href="https://checkout.no7beauty.co.uk" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-27_12-22-11/screenshots/checkout.no7beauty.co.uk.png" alt="checkout.no7beauty.co.uk" loading="lazy" />
+          <img src="../2026-12-28_14-24-21/screenshots/checkout.no7beauty.co.uk.png" alt="checkout.no7beauty.co.uk" loading="lazy" />
           <figcaption>checkout.no7beauty.co.uk</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://community.no7beauty.co.uk" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-27_12-22-11/screenshots/community.no7beauty.co.uk.png" alt="community.no7beauty.co.uk" loading="lazy" />
+          <img src="../2026-12-28_14-24-21/screenshots/community.no7beauty.co.uk.png" alt="community.no7beauty.co.uk" loading="lazy" />
           <figcaption>community.no7beauty.co.uk</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://horizon-api.www.no7beauty.co.uk" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-27_12-22-11/screenshots/horizon-api.www.no7beauty.co.uk.png" alt="horizon-api.www.no7beauty.co.uk" loading="lazy" />
+          <img src="../2026-12-28_14-24-21/screenshots/horizon-api.www.no7beauty.co.uk.png" alt="horizon-api.www.no7beauty.co.uk" loading="lazy" />
           <figcaption>horizon-api.www.no7beauty.co.uk</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://no7beauty.co.uk" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-27_12-22-11/screenshots/no7beauty.co.uk.png" alt="no7beauty.co.uk" loading="lazy" />
+          <img src="../2026-12-28_14-24-21/screenshots/no7beauty.co.uk.png" alt="no7beauty.co.uk" loading="lazy" />
           <figcaption>no7beauty.co.uk</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://www.no7beauty.co.uk" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-27_12-22-11/screenshots/www.no7beauty.co.uk.png" alt="www.no7beauty.co.uk" loading="lazy" />
+          <img src="../2026-12-28_14-24-21/screenshots/www.no7beauty.co.uk.png" alt="www.no7beauty.co.uk" loading="lazy" />
           <figcaption>www.no7beauty.co.uk</figcaption>
         </a>
       </figure>

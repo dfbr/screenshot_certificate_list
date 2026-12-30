@@ -1,5 +1,5 @@
 ---
-title: "lizearle.com Gallery (29.12.2026)"
+title: "lizearle.com Gallery (30.12.2026)"
 layout: gallery
 ---
 
@@ -8,55 +8,55 @@ layout: gallery
     <div id="gallery-grid">
       <figure class="gallery-item">
         <a href="https://community.lizearle.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-29_13-45-18/screenshots/community.lizearle.com.png" alt="community.lizearle.com" loading="lazy" />
+          <img src="../2026-12-30_13-00-10/screenshots/community.lizearle.com.png" alt="community.lizearle.com" loading="lazy" />
           <figcaption>community.lizearle.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://da.lizearle.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-29_13-45-18/screenshots/da.lizearle.com.png" alt="da.lizearle.com" loading="lazy" />
+          <img src="../2026-12-30_13-00-10/screenshots/da.lizearle.com.png" alt="da.lizearle.com" loading="lazy" />
           <figcaption>da.lizearle.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://data.comms.lizearle.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-29_13-45-18/screenshots/data.comms.lizearle.com.png" alt="data.comms.lizearle.com" loading="lazy" />
+          <img src="../2026-12-30_13-00-10/screenshots/data.comms.lizearle.com.png" alt="data.comms.lizearle.com" loading="lazy" />
           <figcaption>data.comms.lizearle.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://data.crm.lizearle.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-29_13-45-18/screenshots/data.crm.lizearle.com.png" alt="data.crm.lizearle.com" loading="lazy" />
+          <img src="../2026-12-30_13-00-10/screenshots/data.crm.lizearle.com.png" alt="data.crm.lizearle.com" loading="lazy" />
           <figcaption>data.crm.lizearle.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://itservices.lizearle.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-29_13-45-18/screenshots/itservices.lizearle.com.png" alt="itservices.lizearle.com" loading="lazy" />
+          <img src="../2026-12-30_13-00-10/screenshots/itservices.lizearle.com.png" alt="itservices.lizearle.com" loading="lazy" />
           <figcaption>itservices.lizearle.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://kanef.lizearle.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-29_13-45-18/screenshots/kanef.lizearle.com.png" alt="kanef.lizearle.com" loading="lazy" />
+          <img src="../2026-12-30_13-00-10/screenshots/kanef.lizearle.com.png" alt="kanef.lizearle.com" loading="lazy" />
           <figcaption>kanef.lizearle.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://retailsupport.lizearle.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-29_13-45-18/screenshots/retailsupport.lizearle.com.png" alt="retailsupport.lizearle.com" loading="lazy" />
+          <img src="../2026-12-30_13-00-10/screenshots/retailsupport.lizearle.com.png" alt="retailsupport.lizearle.com" loading="lazy" />
           <figcaption>retailsupport.lizearle.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://signup.crm.lizearle.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-29_13-45-18/screenshots/signup.crm.lizearle.com.png" alt="signup.crm.lizearle.com" loading="lazy" />
+          <img src="../2026-12-30_13-00-10/screenshots/signup.crm.lizearle.com.png" alt="signup.crm.lizearle.com" loading="lazy" />
           <figcaption>signup.crm.lizearle.com</figcaption>
         </a>
       </figure>
       <figure class="gallery-item">
         <a href="https://smetrics.lizearle.com" target="_blank" rel="noopener noreferrer">
-          <img src="../2026-12-29_13-45-18/screenshots/smetrics.lizearle.com.png" alt="smetrics.lizearle.com" loading="lazy" />
+          <img src="../2026-12-30_13-00-10/screenshots/smetrics.lizearle.com.png" alt="smetrics.lizearle.com" loading="lazy" />
           <figcaption>smetrics.lizearle.com</figcaption>
         </a>
       </figure>

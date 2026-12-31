@@ -12,7 +12,7 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.bootsopticians.co.uk).
 
-## Latest Run: 30.12.2026
+## Latest Run: 31.12.2026
 
 | Metric | Count |
 |-------:|------:|
@@ -24,6 +24,7 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.bootsopticians.co.uk).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `31.12.2026` | 1 | 0 | [View](2026-12-31_13-16-18/) |
 | `30.12.2026` | 1 | 0 | [View](2026-12-30_12-49-45/) |
 | `29.12.2026` | 1 | 0 | [View](2026-12-29_13-39-29/) |
 | `28.12.2026` | 1 | 0 | [View](2026-12-28_14-15-50/) |
@@ -33,4 +34,3 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.bootsopticians.co.uk).
 | `24.12.2026` | 1 | 0 | [View](2026-12-24_12-37-23/) |
 | `23.12.2026` | 1 | 0 | [View](2026-12-23_12-25-39/) |
 | `22.12.2026` | 1 | 0 | [View](2026-12-22_12-43-20/) |
-| `21.12.2026` | 1 | 0 | [View](2026-12-21_12-54-40/) |

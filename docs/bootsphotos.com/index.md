@@ -12,7 +12,7 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.bootsphotos.com).
 
-## Latest Run: 30.12.2026
+## Latest Run: 31.12.2026
 
 | Metric | Count |
 |-------:|------:|
@@ -24,6 +24,7 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.bootsphotos.com).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `31.12.2026` | 1 | 0 | [View](2026-12-31_13-19-23/) |
 | `30.12.2026` | 1 | 0 | [View](2026-12-30_12-53-06/) |
 | `29.12.2026` | 1 | 0 | [View](2026-12-29_13-40-58/) |
 | `28.12.2026` | 1 | 0 | [View](2026-12-28_14-18-20/) |
@@ -33,4 +34,3 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.bootsphotos.com).
 | `24.12.2026` | 1 | 0 | [View](2026-12-24_12-40-14/) |
 | `23.12.2026` | 1 | 0 | [View](2026-12-23_12-27-32/) |
 | `22.12.2026` | 1 | 0 | [View](2026-12-22_12-44-44/) |
-| `21.12.2026` | 1 | 0 | [View](2026-12-21_12-57-22/) |

@@ -12,7 +12,7 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.fitforhospital.co.uk).
 
-## Latest Run: 31.12.2026
+## Latest Run: 01.01.2027
 
 | Metric | Count |
 |-------:|------:|
@@ -24,6 +24,7 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.fitforhospital.co.uk).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `01.01.2027` | 1 | 0 | [View](2027-01-01_13-46-01/) |
 | `31.12.2026` | 1 | 0 | [View](2026-12-31_13-25-12/) |
 | `30.12.2026` | 1 | 0 | [View](2026-12-30_12-59-29/) |
 | `29.12.2026` | 1 | 0 | [View](2026-12-29_13-44-19/) |
@@ -33,4 +34,3 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.fitforhospital.co.uk).
 | `25.12.2026` | 1 | 0 | [View](2026-12-25_12-29-44/) |
 | `24.12.2026` | 1 | 0 | [View](2026-12-24_12-46-26/) |
 | `23.12.2026` | 1 | 0 | [View](2026-12-23_12-31-56/) |
-| `22.12.2026` | 1 | 0 | [View](2026-12-22_12-48-37/) |

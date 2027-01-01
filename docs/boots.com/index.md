@@ -12,17 +12,18 @@ legacy: false
 
 Subdomains from [crt.sh](https://crt.sh/?q=%.boots.com).
 
-## Latest Run: 31.12.2026
+## Latest Run: 01.01.2027
 
 | Metric | Count |
 |-------:|------:|
 | Total subdomains found | 772 |
-| Online | 11 |
-| ERR_CONNECTION_RESET | 2 |
+| Online | 12 |
+| ERR_CONNECTION_RESET | 1 |
+| ERR_EMPTY_RESPONSE | 1 |
 | ERR_NAME_NOT_RESOLVED | 673 |
 | ERR_SSL_UNRECOGNIZED_NAME_ALERT | 1 |
 | ERR_SSL_VERSION_OR_CIPHER_MISMATCH | 1 |
-| HTTP 403 | 36 |
+| HTTP 403 | 35 |
 | HTTP 404 | 11 |
 | HTTP 409 | 3 |
 | HTTP 500 | 2 |
@@ -32,6 +33,7 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.boots.com).
 
 | Run | Subdomains | Online | Details |
 |-----|-----------|--------|---------|
+| `01.01.2027` | 772 | 12 | [View](2027-01-01_13-28-24/) |
 | `31.12.2026` | 772 | 11 | [View](2026-12-31_12-57-59/) |
 | `30.12.2026` | 772 | 11 | [View](2026-12-30_12-37-30/) |
 | `29.12.2026` | 772 | 15 | [View](2026-12-29_13-22-58/) |
@@ -41,4 +43,3 @@ Subdomains from [crt.sh](https://crt.sh/?q=%.boots.com).
 | `25.12.2026` | 772 | 14 | [View](2026-12-25_12-04-14/) |
 | `24.12.2026` | 772 | 14 | [View](2026-12-24_12-17-59/) |
 | `23.12.2026` | 772 | 14 | [View](2026-12-23_12-06-43/) |
-| `22.12.2026` | 772 | 15 | [View](2026-12-22_12-29-29/) |

@@ -1,5 +1,5 @@
 ---
-title: "boots-pharmacy.co.uk Gallery (31.12.2026)"
+title: "boots-pharmacy.co.uk Gallery (01.01.2027)"
 layout: gallery
 ---
 

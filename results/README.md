@@ -3,7 +3,7 @@
 Automated screenshots of domains found in certificate transparency logs via
 [crt.sh](https://crt.sh/).
 
-> Last updated: 01.01.2027
+> Last updated: 02.01.2027
 
 ## Results
 
@@ -31,9 +31,9 @@ Previous runs:
 | `08.04.2026` | [08.04.2026](alrekhelseklynge.no/2026-04-08_08-39-31/README.md) |
 
 
-### [aromatherapyassociates.com](aromatherapyassociates.com/2027-01-01_13-23-49/README.md)
+### [aromatherapyassociates.com](aromatherapyassociates.com/2027-01-02_11-57-02/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -48,6 +48,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](aromatherapyassociates.com/2027-01-02_11-57-02/README.md) |
 | `01.01.2027` | [01.01.2027](aromatherapyassociates.com/2027-01-01_13-23-49/README.md) |
 | `31.12.2026` | [31.12.2026](aromatherapyassociates.com/2026-12-31_12-52-21/README.md) |
 | `30.12.2026` | [30.12.2026](aromatherapyassociates.com/2026-12-30_12-32-42/README.md) |
@@ -57,7 +58,6 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](aromatherapyassociates.com/2026-12-26_11-26-14/README.md) |
 | `25.12.2026` | [25.12.2026](aromatherapyassociates.com/2026-12-25_11-56-35/README.md) |
 | `24.12.2026` | [24.12.2026](aromatherapyassociates.com/2026-12-24_12-06-46/README.md) |
-| `23.12.2026` | [23.12.2026](aromatherapyassociates.com/2026-12-23_11-59-06/README.md) |
 
 
 ### [baerekraftsforskning.no](baerekraftsforskning.no/2026-04-15_06-54-10/README.md)
@@ -133,9 +133,9 @@ Previous runs:
 | `08.04.2026` | [08.04.2026](bioxsd.org/2026-04-08_08-39-24/README.md) |
 
 
-### [boots-opticians.co.uk](boots-opticians.co.uk/2027-01-01_13-23-49/README.md)
+### [boots-opticians.co.uk](boots-opticians.co.uk/2027-01-02_11-57-02/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -147,6 +147,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](boots-opticians.co.uk/2027-01-02_11-57-02/README.md) |
 | `01.01.2027` | [01.01.2027](boots-opticians.co.uk/2027-01-01_13-23-49/README.md) |
 | `31.12.2026` | [31.12.2026](boots-opticians.co.uk/2026-12-31_12-52-21/README.md) |
 | `30.12.2026` | [30.12.2026](boots-opticians.co.uk/2026-12-30_12-32-42/README.md) |
@@ -156,12 +157,11 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](boots-opticians.co.uk/2026-12-26_11-26-14/README.md) |
 | `25.12.2026` | [25.12.2026](boots-opticians.co.uk/2026-12-25_11-56-35/README.md) |
 | `24.12.2026` | [24.12.2026](boots-opticians.co.uk/2026-12-24_12-06-46/README.md) |
-| `23.12.2026` | [23.12.2026](boots-opticians.co.uk/2026-12-23_11-59-06/README.md) |
 
 
-### [boots-pharmacy.co.uk](boots-pharmacy.co.uk/2027-01-01_13-26-18/README.md)
+### [boots-pharmacy.co.uk](boots-pharmacy.co.uk/2027-01-02_11-59-08/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -173,6 +173,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](boots-pharmacy.co.uk/2027-01-02_11-59-08/README.md) |
 | `01.01.2027` | [01.01.2027](boots-pharmacy.co.uk/2027-01-01_13-26-18/README.md) |
 | `31.12.2026` | [31.12.2026](boots-pharmacy.co.uk/2026-12-31_12-54-32/README.md) |
 | `30.12.2026` | [30.12.2026](boots-pharmacy.co.uk/2026-12-30_12-35-11/README.md) |
@@ -182,12 +183,11 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](boots-pharmacy.co.uk/2026-12-26_11-29-08/README.md) |
 | `25.12.2026` | [25.12.2026](boots-pharmacy.co.uk/2026-12-25_11-59-54/README.md) |
 | `24.12.2026` | [24.12.2026](boots-pharmacy.co.uk/2026-12-24_12-09-37/README.md) |
-| `23.12.2026` | [23.12.2026](boots-pharmacy.co.uk/2026-12-23_12-01-41/README.md) |
 
 
-### [boots-uk.com](boots-uk.com/2027-01-01_13-26-37/README.md)
+### [boots-uk.com](boots-uk.com/2027-01-02_11-59-11/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -198,6 +198,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](boots-uk.com/2027-01-02_11-59-11/README.md) |
 | `01.01.2027` | [01.01.2027](boots-uk.com/2027-01-01_13-26-37/README.md) |
 | `31.12.2026` | [31.12.2026](boots-uk.com/2026-12-31_12-54-36/README.md) |
 | `30.12.2026` | [30.12.2026](boots-uk.com/2026-12-30_12-35-38/README.md) |
@@ -207,12 +208,11 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](boots-uk.com/2026-12-26_11-29-34/README.md) |
 | `25.12.2026` | [25.12.2026](boots-uk.com/2026-12-25_12-00-28/README.md) |
 | `24.12.2026` | [24.12.2026](boots-uk.com/2026-12-24_12-14-10/README.md) |
-| `23.12.2026` | [23.12.2026](boots-uk.com/2026-12-23_12-01-58/README.md) |
 
 
-### [boots.co.th](boots.co.th/2027-01-01_13-26-42/README.md)
+### [boots.co.th](boots.co.th/2027-01-02_11-59-14/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -226,6 +226,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](boots.co.th/2027-01-02_11-59-14/README.md) |
 | `01.01.2027` | [01.01.2027](boots.co.th/2027-01-01_13-26-42/README.md) |
 | `31.12.2026` | [31.12.2026](boots.co.th/2026-12-31_12-55-05/README.md) |
 | `30.12.2026` | [30.12.2026](boots.co.th/2026-12-30_12-36-07/README.md) |
@@ -235,12 +236,11 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](boots.co.th/2026-12-26_11-29-44/README.md) |
 | `25.12.2026` | [25.12.2026](boots.co.th/2026-12-25_12-01-15/README.md) |
 | `24.12.2026` | [24.12.2026](boots.co.th/2026-12-24_12-14-17/README.md) |
-| `23.12.2026` | [23.12.2026](boots.co.th/2026-12-23_12-02-23/README.md) |
 
 
-### [boots.co.uk](boots.co.uk/2027-01-01_13-26-48/README.md)
+### [boots.co.uk](boots.co.uk/2027-01-02_11-59-21/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -256,6 +256,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](boots.co.uk/2027-01-02_11-59-21/README.md) |
 | `01.01.2027` | [01.01.2027](boots.co.uk/2027-01-01_13-26-48/README.md) |
 | `31.12.2026` | [31.12.2026](boots.co.uk/2026-12-31_12-57-40/README.md) |
 | `30.12.2026` | [30.12.2026](boots.co.uk/2026-12-30_12-37-12/README.md) |
@@ -265,12 +266,11 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](boots.co.uk/2026-12-26_11-29-57/README.md) |
 | `25.12.2026` | [25.12.2026](boots.co.uk/2026-12-25_12-02-00/README.md) |
 | `24.12.2026` | [24.12.2026](boots.co.uk/2026-12-24_12-15-02/README.md) |
-| `23.12.2026` | [23.12.2026](boots.co.uk/2026-12-23_12-02-52/README.md) |
 
 
-### [boots.com](boots.com/2027-01-01_13-28-24/README.md)
+### [boots.com](boots.com/2027-01-02_12-01-13/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -291,6 +291,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](boots.com/2027-01-02_12-01-13/README.md) |
 | `01.01.2027` | [01.01.2027](boots.com/2027-01-01_13-28-24/README.md) |
 | `31.12.2026` | [31.12.2026](boots.com/2026-12-31_12-57-59/README.md) |
 | `30.12.2026` | [30.12.2026](boots.com/2026-12-30_12-37-30/README.md) |
@@ -300,18 +301,17 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](boots.com/2026-12-26_11-31-21/README.md) |
 | `25.12.2026` | [25.12.2026](boots.com/2026-12-25_12-04-14/README.md) |
 | `24.12.2026` | [24.12.2026](boots.com/2026-12-24_12-17-59/README.md) |
-| `23.12.2026` | [23.12.2026](boots.com/2026-12-23_12-06-43/README.md) |
 
 
-### [boots.ie](boots.ie/2027-01-01_13-33-05/README.md)
+### [boots.ie](boots.ie/2027-01-02_12-04-26/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
 | Total domains found | 82 |
 | Successes | 6 |
-| ERR_CONNECTION_RESET | 1 |
+| ERR_EMPTY_RESPONSE | 1 |
 | ERR_NAME_NOT_RESOLVED | 55 |
 | ERR_SSL_UNRECOGNIZED_NAME_ALERT | 1 |
 | HTTP 403 | 14 |
@@ -323,6 +323,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](boots.ie/2027-01-02_12-04-26/README.md) |
 | `01.01.2027` | [01.01.2027](boots.ie/2027-01-01_13-33-05/README.md) |
 | `31.12.2026` | [31.12.2026](boots.ie/2026-12-31_13-04-01/README.md) |
 | `30.12.2026` | [30.12.2026](boots.ie/2026-12-30_12-43-10/README.md) |
@@ -332,12 +333,11 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](boots.ie/2026-12-26_11-35-33/README.md) |
 | `25.12.2026` | [25.12.2026](boots.ie/2026-12-25_12-12-22/README.md) |
 | `24.12.2026` | [24.12.2026](boots.ie/2026-12-24_12-22-30/README.md) |
-| `23.12.2026` | [23.12.2026](boots.ie/2026-12-23_12-17-00/README.md) |
 
 
-### [boots.jobs](boots.jobs/2027-01-01_13-35-25/README.md)
+### [boots.jobs](boots.jobs/2027-01-02_12-06-46/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -348,6 +348,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](boots.jobs/2027-01-02_12-06-46/README.md) |
 | `01.01.2027` | [01.01.2027](boots.jobs/2027-01-01_13-35-25/README.md) |
 | `31.12.2026` | [31.12.2026](boots.jobs/2026-12-31_13-06-31/README.md) |
 | `30.12.2026` | [30.12.2026](boots.jobs/2026-12-30_12-45-27/README.md) |
@@ -357,12 +358,11 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](boots.jobs/2026-12-26_11-41-19/README.md) |
 | `25.12.2026` | [25.12.2026](boots.jobs/2026-12-25_12-15-00/README.md) |
 | `24.12.2026` | [24.12.2026](boots.jobs/2026-12-24_12-27-42/README.md) |
-| `23.12.2026` | [23.12.2026](boots.jobs/2026-12-23_12-19-58/README.md) |
 
 
-### [bootsadvantagecard.co.uk](bootsadvantagecard.co.uk/2027-01-01_13-35-30/README.md)
+### [bootsadvantagecard.co.uk](bootsadvantagecard.co.uk/2027-01-02_12-06-50/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -374,6 +374,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](bootsadvantagecard.co.uk/2027-01-02_12-06-50/README.md) |
 | `01.01.2027` | [01.01.2027](bootsadvantagecard.co.uk/2027-01-01_13-35-30/README.md) |
 | `31.12.2026` | [31.12.2026](bootsadvantagecard.co.uk/2026-12-31_13-07-36/README.md) |
 | `30.12.2026` | [30.12.2026](bootsadvantagecard.co.uk/2026-12-30_12-45-51/README.md) |
@@ -383,12 +384,11 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](bootsadvantagecard.co.uk/2026-12-26_11-42-05/README.md) |
 | `25.12.2026` | [25.12.2026](bootsadvantagecard.co.uk/2026-12-25_12-16-06/README.md) |
 | `24.12.2026` | [24.12.2026](bootsadvantagecard.co.uk/2026-12-24_12-28-07/README.md) |
-| `23.12.2026` | [23.12.2026](bootsadvantagecard.co.uk/2026-12-23_12-20-14/README.md) |
 
 
-### [bootsadvantagecard.com](bootsadvantagecard.com/2027-01-01_13-37-35/README.md)
+### [bootsadvantagecard.com](bootsadvantagecard.com/2027-01-02_12-08-56/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -400,6 +400,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](bootsadvantagecard.com/2027-01-02_12-08-56/README.md) |
 | `01.01.2027` | [01.01.2027](bootsadvantagecard.com/2027-01-01_13-37-35/README.md) |
 | `31.12.2026` | [31.12.2026](bootsadvantagecard.com/2026-12-31_13-13-34/README.md) |
 | `30.12.2026` | [30.12.2026](bootsadvantagecard.com/2026-12-30_12-48-16/README.md) |
@@ -409,12 +410,11 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](bootsadvantagecard.com/2026-12-26_11-44-39/README.md) |
 | `25.12.2026` | [25.12.2026](bootsadvantagecard.com/2026-12-25_12-21-14/README.md) |
 | `24.12.2026` | [24.12.2026](bootsadvantagecard.com/2026-12-24_12-31-06/README.md) |
-| `23.12.2026` | [23.12.2026](bootsadvantagecard.com/2026-12-23_12-22-43/README.md) |
 
 
-### [bootsinsurance.com](bootsinsurance.com/2027-01-01_13-39-40/README.md)
+### [bootsinsurance.com](bootsinsurance.com/2027-01-02_12-11-03/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -426,6 +426,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](bootsinsurance.com/2027-01-02_12-11-03/README.md) |
 | `01.01.2027` | [01.01.2027](bootsinsurance.com/2027-01-01_13-39-40/README.md) |
 | `31.12.2026` | [31.12.2026](bootsinsurance.com/2026-12-31_13-14-05/README.md) |
 | `30.12.2026` | [30.12.2026](bootsinsurance.com/2026-12-30_12-48-37/README.md) |
@@ -435,12 +436,11 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](bootsinsurance.com/2026-12-26_11-47-03/README.md) |
 | `25.12.2026` | [25.12.2026](bootsinsurance.com/2026-12-25_12-22-36/README.md) |
 | `24.12.2026` | [24.12.2026](bootsinsurance.com/2026-12-24_12-33-35/README.md) |
-| `23.12.2026` | [23.12.2026](bootsinsurance.com/2026-12-23_12-24-33/README.md) |
 
 
-### [bootsopticians.co.uk](bootsopticians.co.uk/2027-01-01_13-40-46/README.md)
+### [bootsopticians.co.uk](bootsopticians.co.uk/2027-01-02_12-12-08/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -452,6 +452,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](bootsopticians.co.uk/2027-01-02_12-12-08/README.md) |
 | `01.01.2027` | [01.01.2027](bootsopticians.co.uk/2027-01-01_13-40-46/README.md) |
 | `31.12.2026` | [31.12.2026](bootsopticians.co.uk/2026-12-31_13-16-18/README.md) |
 | `30.12.2026` | [30.12.2026](bootsopticians.co.uk/2026-12-30_12-49-45/README.md) |
@@ -461,12 +462,11 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](bootsopticians.co.uk/2026-12-26_11-47-10/README.md) |
 | `25.12.2026` | [25.12.2026](bootsopticians.co.uk/2026-12-25_12-23-47/README.md) |
 | `24.12.2026` | [24.12.2026](bootsopticians.co.uk/2026-12-24_12-37-23/README.md) |
-| `23.12.2026` | [23.12.2026](bootsopticians.co.uk/2026-12-23_12-25-39/README.md) |
 
 
-### [bootspharmacy.co.uk](bootspharmacy.co.uk/2027-01-01_13-41-51/README.md)
+### [bootspharmacy.co.uk](bootspharmacy.co.uk/2027-01-02_12-13-16/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -478,6 +478,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](bootspharmacy.co.uk/2027-01-02_12-13-16/README.md) |
 | `01.01.2027` | [01.01.2027](bootspharmacy.co.uk/2027-01-01_13-41-51/README.md) |
 | `31.12.2026` | [31.12.2026](bootspharmacy.co.uk/2026-12-31_13-18-05/README.md) |
 | `30.12.2026` | [30.12.2026](bootspharmacy.co.uk/2026-12-30_12-51-26/README.md) |
@@ -487,12 +488,11 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](bootspharmacy.co.uk/2026-12-26_11-49-01/README.md) |
 | `25.12.2026` | [25.12.2026](bootspharmacy.co.uk/2026-12-25_12-25-26/README.md) |
 | `24.12.2026` | [24.12.2026](bootspharmacy.co.uk/2026-12-24_12-38-48/README.md) |
-| `23.12.2026` | [23.12.2026](bootspharmacy.co.uk/2026-12-23_12-25-49/README.md) |
 
 
-### [bootsphotos.com](bootsphotos.com/2027-01-01_13-43-14/README.md)
+### [bootsphotos.com](bootsphotos.com/2027-01-02_12-14-26/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -504,6 +504,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](bootsphotos.com/2027-01-02_12-14-26/README.md) |
 | `01.01.2027` | [01.01.2027](bootsphotos.com/2027-01-01_13-43-14/README.md) |
 | `31.12.2026` | [31.12.2026](bootsphotos.com/2026-12-31_13-19-23/README.md) |
 | `30.12.2026` | [30.12.2026](bootsphotos.com/2026-12-30_12-53-06/README.md) |
@@ -513,12 +514,11 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](bootsphotos.com/2026-12-26_11-50-26/README.md) |
 | `25.12.2026` | [25.12.2026](bootsphotos.com/2026-12-25_12-25-27/README.md) |
 | `24.12.2026` | [24.12.2026](bootsphotos.com/2026-12-24_12-40-14/README.md) |
-| `23.12.2026` | [23.12.2026](bootsphotos.com/2026-12-23_12-27-32/README.md) |
 
 
-### [bootsuk.co.uk](bootsuk.co.uk/2027-01-01_13-43-33/README.md)
+### [bootsuk.co.uk](bootsuk.co.uk/2027-01-02_12-16-20/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -530,6 +530,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](bootsuk.co.uk/2027-01-02_12-16-20/README.md) |
 | `01.01.2027` | [01.01.2027](bootsuk.co.uk/2027-01-01_13-43-33/README.md) |
 | `31.12.2026` | [31.12.2026](bootsuk.co.uk/2026-12-31_13-21-31/README.md) |
 | `30.12.2026` | [30.12.2026](bootsuk.co.uk/2026-12-30_12-55-40/README.md) |
@@ -539,12 +540,11 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](bootsuk.co.uk/2026-12-26_11-53-38/README.md) |
 | `25.12.2026` | [25.12.2026](bootsuk.co.uk/2026-12-25_12-27-08/README.md) |
 | `24.12.2026` | [24.12.2026](bootsuk.co.uk/2026-12-24_12-40-26/README.md) |
-| `23.12.2026` | [23.12.2026](bootsuk.co.uk/2026-12-23_12-28-03/README.md) |
 
 
-### [bootswebmd.com](bootswebmd.com/2027-01-01_13-45-20/README.md)
+### [bootswebmd.com](bootswebmd.com/2027-01-02_12-16-40/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -556,6 +556,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](bootswebmd.com/2027-01-02_12-16-40/README.md) |
 | `01.01.2027` | [01.01.2027](bootswebmd.com/2027-01-01_13-45-20/README.md) |
 | `31.12.2026` | [31.12.2026](bootswebmd.com/2026-12-31_13-23-52/README.md) |
 | `30.12.2026` | [30.12.2026](bootswebmd.com/2026-12-30_12-58-06/README.md) |
@@ -565,7 +566,6 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](bootswebmd.com/2026-12-26_11-53-43/README.md) |
 | `25.12.2026` | [25.12.2026](bootswebmd.com/2026-12-25_12-28-27/README.md) |
 | `24.12.2026` | [24.12.2026](bootswebmd.com/2026-12-24_12-43-51/README.md) |
-| `23.12.2026` | [23.12.2026](bootswebmd.com/2026-12-23_12-30-07/README.md) |
 
 
 ### [campingandcaravanningclub.co.uk](campingandcaravanningclub.co.uk/2026-10-09_11-38-50/README.md)
@@ -617,9 +617,9 @@ Previous runs:
 | `08.04.2026` | [08.04.2026](ddm.org/2026-04-08_08-39-28/README.md) |
 
 
-### [dfbp.co.uk](dfbp.co.uk/2027-01-01_13-45-39/README.md)
+### [dfbp.co.uk](dfbp.co.uk/2027-01-02_12-18-27/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -631,6 +631,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](dfbp.co.uk/2027-01-02_12-18-27/README.md) |
 | `01.01.2027` | [01.01.2027](dfbp.co.uk/2027-01-01_13-45-39/README.md) |
 | `31.12.2026` | [31.12.2026](dfbp.co.uk/2026-12-31_13-24-33/README.md) |
 | `30.12.2026` | [30.12.2026](dfbp.co.uk/2026-12-30_12-58-27/README.md) |
@@ -640,17 +641,16 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](dfbp.co.uk/2026-12-26_11-55-46/README.md) |
 | `25.12.2026` | [25.12.2026](dfbp.co.uk/2026-12-25_12-29-31/README.md) |
 | `24.12.2026` | [24.12.2026](dfbp.co.uk/2026-12-24_12-45-18/README.md) |
-| `23.12.2026` | [23.12.2026](dfbp.co.uk/2026-12-23_12-30-08/README.md) |
 
 
-### [dfbr.co.uk](dfbr.co.uk/2027-01-01_13-45-43/README.md)
+### [dfbr.co.uk](dfbr.co.uk/2027-01-02_12-18-30/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
-| Total domains found | 16 |
-| Successes | 14 |
+| Total domains found | 15 |
+| Successes | 13 |
 | HTTP 401 | 1 |
 | HTTP 404 | 1 |
 
@@ -658,6 +658,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](dfbr.co.uk/2027-01-02_12-18-30/README.md) |
 | `01.01.2027` | [01.01.2027](dfbr.co.uk/2027-01-01_13-45-43/README.md) |
 | `31.12.2026` | [31.12.2026](dfbr.co.uk/2026-12-31_13-24-58/README.md) |
 | `30.12.2026` | [30.12.2026](dfbr.co.uk/2026-12-30_12-59-25/README.md) |
@@ -667,7 +668,6 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](dfbr.co.uk/2026-12-26_11-56-53/README.md) |
 | `25.12.2026` | [25.12.2026](dfbr.co.uk/2026-12-25_12-29-34/README.md) |
 | `24.12.2026` | [24.12.2026](dfbr.co.uk/2026-12-24_12-46-04/README.md) |
-| `23.12.2026` | [23.12.2026](dfbr.co.uk/2026-12-23_12-30-35/README.md) |
 
 
 ### [dfbr.github.io](dfbr.github.io/2026-04-24_07-05-31/README.md)
@@ -696,9 +696,9 @@ Previous runs:
 | `17.04.2026` | [17.04.2026](dfbr.github.io/2026-04-17_06-57-36/README.md) |
 
 
-### [fitforhospital.co.uk](fitforhospital.co.uk/2027-01-01_13-46-01/README.md)
+### [fitforhospital.co.uk](fitforhospital.co.uk/2027-01-02_12-18-40/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -710,6 +710,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](fitforhospital.co.uk/2027-01-02_12-18-40/README.md) |
 | `01.01.2027` | [01.01.2027](fitforhospital.co.uk/2027-01-01_13-46-01/README.md) |
 | `31.12.2026` | [31.12.2026](fitforhospital.co.uk/2026-12-31_13-25-12/README.md) |
 | `30.12.2026` | [30.12.2026](fitforhospital.co.uk/2026-12-30_12-59-29/README.md) |
@@ -719,7 +720,6 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](fitforhospital.co.uk/2026-12-26_11-57-02/README.md) |
 | `25.12.2026` | [25.12.2026](fitforhospital.co.uk/2026-12-25_12-29-44/README.md) |
 | `24.12.2026` | [24.12.2026](fitforhospital.co.uk/2026-12-24_12-46-26/README.md) |
-| `23.12.2026` | [23.12.2026](fitforhospital.co.uk/2026-12-23_12-31-56/README.md) |
 
 
 ### [halfords.co.uk](halfords.co.uk/2026-10-09_11-56-47/README.md)
@@ -951,9 +951,9 @@ Previous runs:
 | `08.04.2026` | [08.04.2026](licebase.org/2026-04-08_08-39-29/README.md) |
 
 
-### [lizearle.co.uk](lizearle.co.uk/2027-01-01_13-46-06/README.md)
+### [lizearle.co.uk](lizearle.co.uk/2027-01-02_12-18-44/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -965,6 +965,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](lizearle.co.uk/2027-01-02_12-18-44/README.md) |
 | `01.01.2027` | [01.01.2027](lizearle.co.uk/2027-01-01_13-46-06/README.md) |
 | `31.12.2026` | [31.12.2026](lizearle.co.uk/2026-12-31_13-25-53/README.md) |
 | `30.12.2026` | [30.12.2026](lizearle.co.uk/2026-12-30_13-00-08/README.md) |
@@ -974,12 +975,11 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](lizearle.co.uk/2026-12-26_11-57-05/README.md) |
 | `25.12.2026` | [25.12.2026](lizearle.co.uk/2026-12-25_12-29-48/README.md) |
 | `24.12.2026` | [24.12.2026](lizearle.co.uk/2026-12-24_12-47-38/README.md) |
-| `23.12.2026` | [23.12.2026](lizearle.co.uk/2026-12-23_12-32-51/README.md) |
 
 
-### [lizearle.com](lizearle.com/2027-01-01_13-46-42/README.md)
+### [lizearle.com](lizearle.com/2027-01-02_12-19-20/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -996,6 +996,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](lizearle.com/2027-01-02_12-19-20/README.md) |
 | `01.01.2027` | [01.01.2027](lizearle.com/2027-01-01_13-46-42/README.md) |
 | `31.12.2026` | [31.12.2026](lizearle.com/2026-12-31_13-26-35/README.md) |
 | `30.12.2026` | [30.12.2026](lizearle.com/2026-12-30_13-00-10/README.md) |
@@ -1005,7 +1006,6 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](lizearle.com/2026-12-26_11-57-39/README.md) |
 | `25.12.2026` | [25.12.2026](lizearle.com/2026-12-25_12-30-05/README.md) |
 | `24.12.2026` | [24.12.2026](lizearle.com/2026-12-24_12-48-30/README.md) |
-| `23.12.2026` | [23.12.2026](lizearle.com/2026-12-23_12-34-12/README.md) |
 
 
 ### [ludvigholberg.no](ludvigholberg.no/2026-04-15_06-54-08/README.md)
@@ -1216,21 +1216,21 @@ Previous runs:
 | `08.04.2026` | [08.04.2026](netlib.no/2026-04-08_08-39-32/README.md) |
 
 
-### [no7beauty.co.uk](no7beauty.co.uk/2027-01-01_13-47-12/README.md)
+### [no7beauty.co.uk](no7beauty.co.uk/2027-01-02_12-20-14/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
 | Total domains found | 7 |
 | Successes | 5 |
-| ERR_CONNECTION_RESET | 1 |
-| ERR_EMPTY_RESPONSE | 1 |
+| ERR_EMPTY_RESPONSE | 2 |
 
 Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](no7beauty.co.uk/2027-01-02_12-20-14/README.md) |
 | `01.01.2027` | [01.01.2027](no7beauty.co.uk/2027-01-01_13-47-12/README.md) |
 | `31.12.2026` | [31.12.2026](no7beauty.co.uk/2026-12-31_13-29-09/README.md) |
 | `30.12.2026` | [30.12.2026](no7beauty.co.uk/2026-12-30_13-01-39/README.md) |
@@ -1240,25 +1240,24 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](no7beauty.co.uk/2026-12-26_11-59-24/README.md) |
 | `25.12.2026` | [25.12.2026](no7beauty.co.uk/2026-12-25_12-30-54/README.md) |
 | `24.12.2026` | [24.12.2026](no7beauty.co.uk/2026-12-24_12-48-47/README.md) |
-| `23.12.2026` | [23.12.2026](no7beauty.co.uk/2026-12-23_12-37-20/README.md) |
 
 
-### [no7beauty.com](no7beauty.com/2027-01-01_13-48-22/README.md)
+### [no7beauty.com](no7beauty.com/2027-01-02_12-21-32/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
 | Total domains found | 9 |
 | Successes | 6 |
-| ERR_CONNECTION_RESET | 1 |
-| ERR_EMPTY_RESPONSE | 1 |
+| ERR_EMPTY_RESPONSE | 2 |
 | ERR_NAME_NOT_RESOLVED | 1 |
 
 Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](no7beauty.com/2027-01-02_12-21-32/README.md) |
 | `01.01.2027` | [01.01.2027](no7beauty.com/2027-01-01_13-48-22/README.md) |
 | `31.12.2026` | [31.12.2026](no7beauty.com/2026-12-31_13-30-54/README.md) |
 | `30.12.2026` | [30.12.2026](no7beauty.com/2026-12-30_13-03-16/README.md) |
@@ -1268,12 +1267,11 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](no7beauty.com/2026-12-26_12-01-22/README.md) |
 | `25.12.2026` | [25.12.2026](no7beauty.com/2026-12-25_12-32-51/README.md) |
 | `24.12.2026` | [24.12.2026](no7beauty.com/2026-12-24_12-50-22/README.md) |
-| `23.12.2026` | [23.12.2026](no7beauty.com/2026-12-23_12-38-49/README.md) |
 
 
-### [no7beautycompany.com](no7beautycompany.com/2027-01-01_13-49-31/README.md)
+### [no7beautycompany.com](no7beautycompany.com/2027-01-02_12-22-44/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -1284,6 +1282,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](no7beautycompany.com/2027-01-02_12-22-44/README.md) |
 | `01.01.2027` | [01.01.2027](no7beautycompany.com/2027-01-01_13-49-31/README.md) |
 | `31.12.2026` | [31.12.2026](no7beautycompany.com/2026-12-31_13-33-17/README.md) |
 | `30.12.2026` | [30.12.2026](no7beautycompany.com/2026-12-30_13-05-38/README.md) |
@@ -1293,12 +1292,11 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](no7beautycompany.com/2026-12-26_12-02-54/README.md) |
 | `25.12.2026` | [25.12.2026](no7beautycompany.com/2026-12-25_12-34-26/README.md) |
 | `24.12.2026` | [24.12.2026](no7beautycompany.com/2026-12-24_12-54-12/README.md) |
-| `23.12.2026` | [23.12.2026](no7beautycompany.com/2026-12-23_12-40-06/README.md) |
 
 
-### [no7company.com](no7company.com/2027-01-01_13-50-35/README.md)
+### [no7company.com](no7company.com/2027-01-02_12-24-14/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -1312,6 +1310,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](no7company.com/2027-01-02_12-24-14/README.md) |
 | `01.01.2027` | [01.01.2027](no7company.com/2027-01-01_13-50-35/README.md) |
 | `31.12.2026` | [31.12.2026](no7company.com/2026-12-31_13-33-24/README.md) |
 | `30.12.2026` | [30.12.2026](no7company.com/2026-12-30_13-07-20/README.md) |
@@ -1321,7 +1320,6 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](no7company.com/2026-12-26_12-03-23/README.md) |
 | `25.12.2026` | [25.12.2026](no7company.com/2026-12-25_12-36-10/README.md) |
 | `24.12.2026` | [24.12.2026](no7company.com/2026-12-24_12-55-28/README.md) |
-| `23.12.2026` | [23.12.2026](no7company.com/2026-12-23_12-40-22/README.md) |
 
 
 ### [nsd.no](nsd.no/2026-04-15_06-57-16/README.md)
@@ -1376,9 +1374,9 @@ Previous runs:
 | `07.04.2026` | [07.04.2026](onlythestoriesyouwant.co.uk/2026-04-07_09-18-43/README.md) |
 
 
-### [onlythestoriesyouwant.link](onlythestoriesyouwant.link/2027-01-01_13-50-45/README.md)
+### [onlythestoriesyouwant.link](onlythestoriesyouwant.link/2027-01-02_12-24-25/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -1390,6 +1388,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](onlythestoriesyouwant.link/2027-01-02_12-24-25/README.md) |
 | `01.01.2027` | [01.01.2027](onlythestoriesyouwant.link/2027-01-01_13-50-45/README.md) |
 | `31.12.2026` | [31.12.2026](onlythestoriesyouwant.link/2026-12-31_13-34-27/README.md) |
 | `30.12.2026` | [30.12.2026](onlythestoriesyouwant.link/2026-12-30_13-08-44/README.md) |
@@ -1399,12 +1398,11 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](onlythestoriesyouwant.link/2026-12-26_12-03-32/README.md) |
 | `25.12.2026` | [25.12.2026](onlythestoriesyouwant.link/2026-12-25_12-36-44/README.md) |
 | `24.12.2026` | [24.12.2026](onlythestoriesyouwant.link/2026-12-24_12-55-56/README.md) |
-| `23.12.2026` | [23.12.2026](onlythestoriesyouwant.link/2026-12-23_12-40-29/README.md) |
 
 
-### [rowanpage.co.uk](rowanpage.co.uk/2027-01-01_13-50-54/README.md)
+### [rowanpage.co.uk](rowanpage.co.uk/2027-01-02_12-24-31/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -1416,6 +1414,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](rowanpage.co.uk/2027-01-02_12-24-31/README.md) |
 | `01.01.2027` | [01.01.2027](rowanpage.co.uk/2027-01-01_13-50-54/README.md) |
 | `31.12.2026` | [31.12.2026](rowanpage.co.uk/2026-12-31_13-34-32/README.md) |
 | `30.12.2026` | [30.12.2026](rowanpage.co.uk/2026-12-30_13-09-27/README.md) |
@@ -1425,12 +1424,11 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](rowanpage.co.uk/2026-12-26_12-03-44/README.md) |
 | `25.12.2026` | [25.12.2026](rowanpage.co.uk/2026-12-25_12-37-19/README.md) |
 | `24.12.2026` | [24.12.2026](rowanpage.co.uk/2026-12-24_12-57-01/README.md) |
-| `23.12.2026` | [23.12.2026](rowanpage.co.uk/2026-12-23_12-40-35/README.md) |
 
 
-### [salford.ac.uk](salford.ac.uk/2027-01-01_13-50-59/README.md)
+### [salford.ac.uk](salford.ac.uk/2027-01-02_12-24-34/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -1449,6 +1447,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](salford.ac.uk/2027-01-02_12-24-34/README.md) |
 | `01.01.2027` | [01.01.2027](salford.ac.uk/2027-01-01_13-50-59/README.md) |
 | `31.12.2026` | [31.12.2026](salford.ac.uk/2026-12-31_13-38-33/README.md) |
 | `30.12.2026` | [30.12.2026](salford.ac.uk/2026-12-30_13-09-46/README.md) |
@@ -1458,7 +1457,6 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](salford.ac.uk/2026-12-26_12-04-20/README.md) |
 | `25.12.2026` | [25.12.2026](salford.ac.uk/2026-12-25_12-38-35/README.md) |
 | `24.12.2026` | [24.12.2026](salford.ac.uk/2026-12-24_12-57-08/README.md) |
-| `23.12.2026` | [23.12.2026](salford.ac.uk/2026-12-23_12-40-38/README.md) |
 
 
 ### [sars.no](sars.no/2026-04-15_06-54-07/README.md)
@@ -1559,9 +1557,9 @@ Previous runs:
 | `08.04.2026` | [08.04.2026](skolelab.no/2026-04-08_08-39-32/README.md) |
 
 
-### [sleekmakeup.co.uk](sleekmakeup.co.uk/2027-01-01_13-52-11/README.md)
+### [sleekmakeup.co.uk](sleekmakeup.co.uk/2027-01-02_12-24-42/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -1572,6 +1570,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](sleekmakeup.co.uk/2027-01-02_12-24-42/README.md) |
 | `01.01.2027` | [01.01.2027](sleekmakeup.co.uk/2027-01-01_13-52-11/README.md) |
 | `31.12.2026` | [31.12.2026](sleekmakeup.co.uk/2026-12-31_13-39-51/README.md) |
 | `30.12.2026` | [30.12.2026](sleekmakeup.co.uk/2026-12-30_13-12-46/README.md) |
@@ -1581,12 +1580,11 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](sleekmakeup.co.uk/2026-12-26_12-04-24/README.md) |
 | `25.12.2026` | [25.12.2026](sleekmakeup.co.uk/2026-12-25_12-39-52/README.md) |
 | `24.12.2026` | [24.12.2026](sleekmakeup.co.uk/2026-12-24_13-01-04/README.md) |
-| `23.12.2026` | [23.12.2026](sleekmakeup.co.uk/2026-12-23_12-41-45/README.md) |
 
 
-### [soapandglory.co.uk](soapandglory.co.uk/2027-01-01_13-53-20/README.md)
+### [soapandglory.co.uk](soapandglory.co.uk/2027-01-02_12-26-25/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -1597,6 +1595,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](soapandglory.co.uk/2027-01-02_12-26-25/README.md) |
 | `01.01.2027` | [01.01.2027](soapandglory.co.uk/2027-01-01_13-53-20/README.md) |
 | `31.12.2026` | [31.12.2026](soapandglory.co.uk/2026-12-31_13-41-32/README.md) |
 | `30.12.2026` | [30.12.2026](soapandglory.co.uk/2026-12-30_13-14-02/README.md) |
@@ -1606,12 +1605,11 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](soapandglory.co.uk/2026-12-26_12-05-54/README.md) |
 | `25.12.2026` | [25.12.2026](soapandglory.co.uk/2026-12-25_12-41-58/README.md) |
 | `24.12.2026` | [24.12.2026](soapandglory.co.uk/2026-12-24_13-02-10/README.md) |
-| `23.12.2026` | [23.12.2026](soapandglory.co.uk/2026-12-23_12-43-19/README.md) |
 
 
-### [soapandglory.com](soapandglory.com/2027-01-01_13-54-45/README.md)
+### [soapandglory.com](soapandglory.com/2027-01-02_12-27-36/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -1627,6 +1625,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](soapandglory.com/2027-01-02_12-27-36/README.md) |
 | `01.01.2027` | [01.01.2027](soapandglory.com/2027-01-01_13-54-45/README.md) |
 | `31.12.2026` | [31.12.2026](soapandglory.com/2026-12-31_13-43-52/README.md) |
 | `30.12.2026` | [30.12.2026](soapandglory.com/2026-12-30_13-16-08/README.md) |
@@ -1636,7 +1635,6 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](soapandglory.com/2026-12-26_12-07-28/README.md) |
 | `25.12.2026` | [25.12.2026](soapandglory.com/2026-12-25_12-43-24/README.md) |
 | `24.12.2026` | [24.12.2026](soapandglory.com/2026-12-24_13-04-47/README.md) |
-| `23.12.2026` | [23.12.2026](soapandglory.com/2026-12-23_12-45-16/README.md) |
 
 
 ### [socium.team](socium.team/2026-04-14_07-04-20/README.md)
@@ -1716,9 +1714,9 @@ Previous runs:
 | `08.04.2026` | [08.04.2026](sokogskriv.no/2026-04-08_08-39-30/README.md) |
 
 
-### [soltan.co.uk](soltan.co.uk/2027-01-01_13-56-57/README.md)
+### [soltan.co.uk](soltan.co.uk/2027-01-02_12-29-46/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -1730,6 +1728,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](soltan.co.uk/2027-01-02_12-29-46/README.md) |
 | `01.01.2027` | [01.01.2027](soltan.co.uk/2027-01-01_13-56-57/README.md) |
 | `31.12.2026` | [31.12.2026](soltan.co.uk/2026-12-31_13-46-01/README.md) |
 | `30.12.2026` | [30.12.2026](soltan.co.uk/2026-12-30_13-18-44/README.md) |
@@ -1739,12 +1738,11 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](soltan.co.uk/2026-12-26_12-10-16/README.md) |
 | `25.12.2026` | [25.12.2026](soltan.co.uk/2026-12-25_12-45-55/README.md) |
 | `24.12.2026` | [24.12.2026](soltan.co.uk/2026-12-24_13-07-57/README.md) |
-| `23.12.2026` | [23.12.2026](soltan.co.uk/2026-12-23_12-47-57/README.md) |
 
 
-### [thebootsgroup.co.uk](thebootsgroup.co.uk/2027-01-01_13-59-02/README.md)
+### [thebootsgroup.co.uk](thebootsgroup.co.uk/2027-01-02_12-31-51/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -1755,6 +1753,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](thebootsgroup.co.uk/2027-01-02_12-31-51/README.md) |
 | `01.01.2027` | [01.01.2027](thebootsgroup.co.uk/2027-01-01_13-59-02/README.md) |
 | `31.12.2026` | [31.12.2026](thebootsgroup.co.uk/2026-12-31_13-48-49/README.md) |
 | `30.12.2026` | [30.12.2026](thebootsgroup.co.uk/2026-12-30_13-21-06/README.md) |
@@ -1764,7 +1763,6 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](thebootsgroup.co.uk/2026-12-26_12-14-57/README.md) |
 | `25.12.2026` | [25.12.2026](thebootsgroup.co.uk/2026-12-25_12-48-30/README.md) |
 | `24.12.2026` | [24.12.2026](thebootsgroup.co.uk/2026-12-24_13-16-58/README.md) |
-| `23.12.2026` | [23.12.2026](thebootsgroup.co.uk/2026-12-23_12-50-07/README.md) |
 
 
 ### [uib.no](uib.no/2026-04-15_06-54-11/README.md)
@@ -1901,9 +1899,9 @@ Previous runs:
 | `07.04.2026` | [07.04.2026](www.summize.com/2026-04-07_09-18-35/README.md) |
 
 
-### [yourgoodskin.co.uk](yourgoodskin.co.uk/2027-01-01_13-59-07/README.md)
+### [yourgoodskin.co.uk](yourgoodskin.co.uk/2027-01-02_12-31-56/README.md)
 
-Latest run: `01.01.2027`
+Latest run: `02.01.2027`
 
 | Metric | Count |
 |-------:|------:|
@@ -1914,6 +1912,7 @@ Previous runs:
 
 | Run | Link |
 |-----|------|
+| `02.01.2027` | [02.01.2027](yourgoodskin.co.uk/2027-01-02_12-31-56/README.md) |
 | `01.01.2027` | [01.01.2027](yourgoodskin.co.uk/2027-01-01_13-59-07/README.md) |
 | `31.12.2026` | [31.12.2026](yourgoodskin.co.uk/2026-12-31_13-50-01/README.md) |
 | `30.12.2026` | [30.12.2026](yourgoodskin.co.uk/2026-12-30_13-21-43/README.md) |
@@ -1923,7 +1922,6 @@ Previous runs:
 | `26.12.2026` | [26.12.2026](yourgoodskin.co.uk/2026-12-26_12-15-08/README.md) |
 | `25.12.2026` | [25.12.2026](yourgoodskin.co.uk/2026-12-25_12-49-50/README.md) |
 | `24.12.2026` | [24.12.2026](yourgoodskin.co.uk/2026-12-24_13-18-10/README.md) |
-| `23.12.2026` | [23.12.2026](yourgoodskin.co.uk/2026-12-23_12-50-47/README.md) |
 
 
 
